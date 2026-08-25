@@ -1,0 +1,17 @@
+{
+  "name": "teste-soletraai-v1.0.0",
+  "version": "1.0.0",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-packager . SoletraAi --platform=win32 --arch=x64 --out=dist --overwrite"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "electron": "^43.4.1",
+    "electron-packager": "^17.1.2"
+  }
+}

@@ -1,0 +1,22 @@
+# Dependências
+node_modules/
+
+# Builds e empacotamento Electron
+dist/
+build/
+out/
+
+# Logs e arquivos de sistema
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.DS_Store
+Thumbs.db
+
+# Configurações de IDEs
+.vscode/
+.idea/
+
+# Variáveis de ambiente
+.env
+.env.local
