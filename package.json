@@ -1,7 +1,5 @@
 {
-  "name": "soletra-ai",
-  "version": "1.0.0",
-  "scripts": {
-    "build": "echo 'Deploy estatico pronto'"
-  }
+  "buildCommand": null,
+  "installCommand": null,
+  "outputDirectory": "."
 }
