@@ -340,9 +340,11 @@ const normalizeDifficulty = (value) =>
     "Nível 3": "3",
   })[value] || value;
 
-const normalizeWord = (word) => ({
+const normalizeWord = (word, index = 0) => ({
   ...word,
   difficulty: normalizeDifficulty(word.difficulty),
+  number:
+    word.number !== undefined && word.number !== null ? word.number : index + 1,
 });
 
 const AVATARS = window.APP_DATA?.AVATARS || [
@@ -373,14 +375,26 @@ function App() {
       try {
         const parsed = JSON.parse(saved);
         if (Array.isArray(parsed) && parsed.length > 0) {
-          return parsed.map(normalizeWord);
+          return parsed.map((w, idx) => normalizeWord(w, idx));
         }
       } catch (e) {
         console.error(e);
       }
     }
     const defaultList = window.APP_DATA?.DEFAULT_WORDS || DEFAULT_WORDS;
-    return defaultList.map(normalizeWord);
+    return defaultList.map((w, idx) => normalizeWord(w, idx));
+  });
+
+  const [usedWordsByGrade, setUsedWordsByGrade] = useState(() => {
+    const saved = localStorage.getItem("soletrando_used_words_by_grade");
+    if (saved) {
+      try {
+        return JSON.parse(saved) || {};
+      } catch (e) {
+        console.error(e);
+      }
+    }
+    return {};
   });
 
   const [loadDefaultStudents, setLoadDefaultStudents] = useState(() => {
@@ -413,7 +427,6 @@ function App() {
 
   const [newStudent, setNewStudent] = useState({
     name: "",
-    // grade: "5º Ano A",
     avatar: "🦊",
   });
 
@@ -503,6 +516,13 @@ function App() {
 
   useEffect(() => {
     localStorage.setItem(
+      "soletrando_used_words_by_grade",
+      JSON.stringify(usedWordsByGrade),
+    );
+  }, [usedWordsByGrade]);
+
+  useEffect(() => {
+    localStorage.setItem(
       "soletrando_load_default_students",
       JSON.stringify(loadDefaultStudents),
     );
@@ -583,17 +603,75 @@ function App() {
     );
   };
 
+  const currentStudentObj =
+    students.find((s) => s.id === activeStudentId) || students[0];
+
+  const markWordAsUsed = (word) => {
+    const currentGrade =
+      currentStudentObj?.grade ||
+      (selectedGradeFilter !== "Todas" ? selectedGradeFilter : null);
+    if (!currentGrade) return;
+
+    setUsedWordsByGrade((prev) => {
+      const gradeList = prev[currentGrade] || [];
+      if (gradeList.includes(word)) return prev;
+      return {
+        ...prev,
+        [currentGrade]: [...gradeList, word],
+      };
+    });
+  };
+
+  const handleClearUsedWordsForGrade = (grade) => {
+    setUsedWordsByGrade((prev) => {
+      const updated = { ...prev };
+      delete updated[grade];
+      return updated;
+    });
+    audioFX.playCorrect();
+    setModalMessage({
+      title: "Palavras Liberadas!",
+      body: `O histórico de palavras usadas na turma "${grade}" foi resetado com sucesso.`,
+    });
+  };
+
+  const handleClearAllUsedWords = () => {
+    setUsedWordsByGrade({});
+    audioFX.playCorrect();
+    setModalMessage({
+      title: "Tudo Liberado!",
+      body: "O histórico de palavras usadas em todas as turmas foi resetado.",
+    });
+  };
+
   const startNewRound = () => {
+    const currentGrade = currentStudentObj?.grade || selectedGradeFilter;
+    const usedInGrade =
+      currentGrade && currentGrade !== "Todas"
+        ? usedWordsByGrade[currentGrade] || []
+        : [];
+
     let filtered = wordsList;
     if (difficulty !== "Todos") {
       filtered = wordsList.filter((w) => w.difficulty === difficulty);
     }
-    if (filtered.length === 0) filtered = wordsList;
+
+    if (
+      wordRemovalMode !== "never" &&
+      currentGrade &&
+      currentGrade !== "Todas"
+    ) {
+      filtered = filtered.filter((w) => !usedInGrade.includes(w.word));
+    }
+
     if (filtered.length === 0) {
+      const levelName =
+        difficulty === "Todos" ? "Geral" : getDifficultyLabel(difficulty);
       setModalMessage({
-        title: "Nenhuma palavra cadastrada",
-        body: "Adicione ou importe uma lista de palavras antes de iniciar a soletração.",
+        title: "Palavras Esgotadas!",
+        body: `Todas as palavras do ${levelName} já foram utilizadas para a turma "${currentGrade}". Você pode resetar o histórico em Opções.`,
       });
+      setGameStatus("idle");
       return;
     }
 
@@ -730,12 +808,11 @@ function App() {
 
       updateStudentScore(wordScore, true, target);
 
-      // Remove se configurado para "apenas corretas" ou "todas as usadas"
       if (
         wordRemovalMode === "correct_only" ||
         wordRemovalMode === "all_used"
       ) {
-        setWordsList((prevList) => prevList.filter((w) => w.word !== target));
+        markWordAsUsed(target);
       }
 
       if (newStreak % 3 === 0 && typeof confetti === "function") {
@@ -751,9 +828,8 @@ function App() {
 
       updateStudentScore(0, false, target);
 
-      // Remove se configurado para "todas as usadas"
       if (wordRemovalMode === "all_used") {
-        setWordsList((prevList) => prevList.filter((w) => w.word !== target));
+        markWordAsUsed(target);
       }
 
       if (mode === "classic" && newLives <= 0) {
@@ -773,9 +849,8 @@ function App() {
 
     updateStudentScore(0, false, target);
 
-    // Remove se configurado para "todas as usadas"
     if (wordRemovalMode === "all_used") {
-      setWordsList((prevList) => prevList.filter((w) => w.word !== target));
+      markWordAsUsed(target);
     }
 
     if (mode === "classic" && newLives <= 0) {
@@ -823,10 +898,16 @@ function App() {
     e.preventDefault();
     if (!newWord.word || !newWord.definition) return;
 
+    const maxNum = wordsList.reduce(
+      (max, w) => Math.max(max, w.number || 0),
+      0,
+    );
+
     const added = {
       ...newWord,
       word: newWord.word.trim(),
       example: newWord.example || `Exemplo com a palavra ${newWord.word}.`,
+      number: maxNum + 1,
     };
 
     setWordsList([added, ...wordsList]);
@@ -849,12 +930,18 @@ function App() {
 
     if (words.length === 0) return;
 
+    let currentMax = wordsList.reduce(
+      (max, w) => Math.max(max, w.number || 0),
+      0,
+    );
+
     const addedWords = words.map((word) => ({
       word,
       difficulty: wordListDifficulty,
       category: "Substantivo",
       definition: "Definição a consultar.",
       example: `Exemplo com a palavra ${word}.`,
+      number: ++currentMax,
     }));
 
     setWordsList((currentWords) => [...addedWords, ...currentWords]);
@@ -897,12 +984,18 @@ function App() {
         );
       }
 
+      let currentMax = wordsList.reduce(
+        (max, w) => Math.max(max, w.number || 0),
+        0,
+      );
+
       const wordsToAdd = importedWords.map((item) => ({
         word: String(item.palavra).trim(),
         difficulty: normalizeDifficulty(String(item.nivel).trim()),
         category: String(item.categoria).trim(),
         definition: String(item.definicao).trim(),
         example: String(item.exemplo).trim(),
+        number: item.numero || item.number || ++currentMax,
       }));
 
       const invalidLevel = wordsToAdd.find(
@@ -932,34 +1025,19 @@ function App() {
     audioFX.playClick();
   };
 
-  const currentStudentObj =
-    students.find((s) => s.id === activeStudentId) || students[0];
-
   const getNumberedWords = (sourceList = wordsList) => {
-    return sourceList.map((item, index) => ({
-      ...item,
-      number: index + 1,
-    }));
+    return sourceList;
   };
 
   const groupWordsByDifficulty = (sourceList = wordsList) => {
     return DIFFICULTY_LEVELS.map((level) => ({
       level,
-      items: getNumberedWords(
-        sourceList.filter((item) => item.difficulty === level),
-      ),
+      items: sourceList.filter((item) => item.difficulty === level),
     })).filter((group) => group.items.length > 0);
   };
 
   const getCurrentWordNumber = () => {
-    const source =
-      difficulty === "Todos"
-        ? wordsList
-        : wordsList.filter((item) => item.difficulty === difficulty);
-    const currentIndex = source.findIndex(
-      (item) => item.word === currentWordObj?.word,
-    );
-    return currentIndex >= 0 ? currentIndex + 1 : null;
+    return currentWordObj?.number ?? null;
   };
 
   const getPrintableWords = (targetDifficulty = difficulty) => {
@@ -989,21 +1067,21 @@ function App() {
     const content = printableGroups
       .map(
         (group) => `
-                        <div class="level-section">
-                            <h2>${getDifficultyLabel(group.level)}</h2>
-                            <div class="grid">
-                                ${
-                                  group.items
-                                    .map(
-                                      (item) =>
-                                        `<div class="row"><span class="num">${String(item.number).padStart(2, "0")}</span><span class="word">${item.word}</span></div>`,
-                                    )
-                                    .join("") ||
-                                  "<p>Nenhuma palavra cadastrada para este nível.</p>"
-                                }
-                            </div>
-                        </div>
-                    `,
+          <div class="level-section">
+              <h2>${getDifficultyLabel(group.level)}</h2>
+              <div class="grid">
+                  ${
+                    group.items
+                      .map(
+                        (item) =>
+                          `<div class="row"><span class="num">${String(item.number).padStart(2, "0")}</span><span class="word">${item.word}</span></div>`,
+                      )
+                      .join("") ||
+                    "<p>Nenhuma palavra cadastrada para este nível.</p>"
+                  }
+              </div>
+          </div>
+        `,
       )
       .join("");
 
@@ -1027,87 +1105,87 @@ function App() {
 
     printDocument.open();
     printDocument.write(`
-                    <html>
-                        <head>
-                            <title>${title}</title>
-                            <style>
-                                body {
-                                    font-family: Arial, sans-serif;
-                                    background: #f8fafc;
-                                    color: #0f172a;
-                                    padding: 28px;
-                                    margin: 0;
-                                }
-                                @page {
-                                    margin: 12mm;
-                                }
-                                h1 {
-                                    text-align: center;
-                                    margin-bottom: 20px;
-                                    color: #0b4e48;
-                                    font-size: 28px;
-                                }
-                                .level-section {
-                                    margin-bottom: 24px;
-                                    break-inside: avoid;
-                                    page-break-inside: avoid;
-                                }
-                                .level-section h2 {
-                                    margin: 0 0 12px;
-                                    font-size: 22px;
-                                    color: #5a2d70;
-                                    break-after: avoid;
-                                    page-break-after: avoid;
-                                }
-                                .grid {
-                                    display: grid;
-                                    grid-template-columns: repeat(2, minmax(180px, 1fr));
-                                    gap: 12px 18px;
-                                }
-                                .row {
-                                    display: flex;
-                                    align-items: center;
-                                    gap: 12px;
-                                    border: 1px solid #dbeafe;
-                                    background: white;
-                                    border-radius: 10px;
-                                    padding: 10px 12px;
-                                    min-height: 52px;
-                                    break-inside: avoid;
-                                    page-break-inside: avoid;
-                                }
-                                .num {
-                                    min-width: 38px;
-                                    display: inline-flex;
-                                    align-items: center;
-                                    justify-content: center;
-                                    background: #0b4e48;
-                                    color: white;
-                                    font-weight: bold;
-                                    border-radius: 8px;
-                                    padding: 6px 8px;
-                                    font-size: 14px;
-                                }
-                                .word {
-                                    min-width: 0;
-                                    font-size: 18px;
-                                    font-weight: 700;
-                                    letter-spacing: 0.04em;
-                                    text-transform: lowercase;
-                                    overflow-wrap: anywhere;
-                                    word-break: break-word;
-                                }
-                                @media print {
-                                    body { padding: 14px; }
-                                }
-                            </style>
-                        </head>
-                        <body>
-                            <h1>${title}</h1>
-                            ${content || "<p>Nenhuma palavra cadastrada para este filtro.</p>"}
-                        </body>
-                    </html>
-                `);
+      <html>
+          <head>
+              <title>${title}</title>
+              <style>
+                  body {
+                      font-family: Arial, sans-serif;
+                      background: #f8fafc;
+                      color: #0f172a;
+                      padding: 28px;
+                      margin: 0;
+                  }
+                  @page {
+                      margin: 12mm;
+                  }
+                  h1 {
+                      text-align: center;
+                      margin-bottom: 20px;
+                      color: #0b4e48;
+                      font-size: 28px;
+                  }
+                  .level-section {
+                      margin-bottom: 24px;
+                      break-inside: avoid;
+                      page-break-inside: avoid;
+                  }
+                  .level-section h2 {
+                      margin: 0 0 12px;
+                      font-size: 22px;
+                      color: #5a2d70;
+                      break-after: avoid;
+                      page-break-after: avoid;
+                  }
+                  .grid {
+                      display: grid;
+                      grid-template-columns: repeat(2, minmax(180px, 1fr));
+                      gap: 12px 18px;
+                  }
+                  .row {
+                      display: flex;
+                      align-items: center;
+                      gap: 12px;
+                      border: 1px solid #dbeafe;
+                      background: white;
+                      border-radius: 10px;
+                      padding: 10px 12px;
+                      min-height: 52px;
+                      break-inside: avoid;
+                      page-break-inside: avoid;
+                  }
+                  .num {
+                      min-width: 38px;
+                      display: inline-flex;
+                      align-items: center;
+                      justify-content: center;
+                      background: #0b4e48;
+                      color: white;
+                      font-weight: bold;
+                      border-radius: 8px;
+                      padding: 6px 8px;
+                      font-size: 14px;
+                  }
+                  .word {
+                      min-width: 0;
+                      font-size: 18px;
+                      font-weight: 700;
+                      letter-spacing: 0.04em;
+                      text-transform: lowercase;
+                      overflow-wrap: anywhere;
+                      word-break: break-word;
+                  }
+                  @media print {
+                      body { padding: 14px; }
+                  }
+              </style>
+          </head>
+          <body>
+              <h1>${title}</h1>
+              ${content || "<p>Nenhuma palavra cadastrada para este filtro.</p>"}
+          </body>
+      </html>
+    `);
     printDocument.close();
   };
 
@@ -1115,34 +1193,6 @@ function App() {
     <div className="app-container max-w-5xl mx-auto overflow-hidden">
       <header className="header-bg p-5 text-white flex flex-col md:flex-row justify-between items-center gap-4 border-b border-teal-800">
         <div className="flex items-center gap-3">
-          {/* <div className="w-12 h-12 rounded-xl bg-gradient-to-tr from-[#0b4e48] to-[#136c64] border border-white/20 flex items-center justify-center shadow-lg">
-            <svg
-              viewBox="0 0 100 100"
-              className="w-8 h-8"
-              fill="none"
-              xmlns="http://www.w3.org/2000/svg"
-            >
-              <path
-                d="M22 80L50 20L78 80"
-                stroke="#c7f9f5"
-                strokeWidth="10"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-              />
-              <path
-                d="M33 58H67"
-                stroke="#fbbf24"
-                strokeWidth="8"
-                strokeLinecap="round"
-              />
-              <path
-                d="M50 12L53 22L63 22L55 28L58 38L50 32L42 38L45 28L37 22L47 22Z"
-                fill="#fbbf24"
-              />
-              <circle cx="50" cy="58" r="4" fill="#ffffff" />
-            </svg>
-          </div> */}
-
           <div className="w-12 h-12 rounded-xl bg-gradient-to-br from-teal-500 to-[#0b4e48] border border-white/20 flex items-center justify-center shadow-lg">
             <svg
               viewBox="0 0 100 100"
@@ -1150,7 +1200,6 @@ function App() {
               fill="none"
               xmlns="http://www.w3.org/2000/svg"
             >
-              {/* Balão de Fala */}
               <path
                 d="M20 25C20 19.4772 24.4772 15 30 15H70C75.5228 15 80 19.4772 80 25V60C80 65.5228 75.5228 70 70 70H38L24 82V70H30C24.4772 70 20 65.5228 20 60V25Z"
                 fill="#ffffff"
@@ -1159,7 +1208,6 @@ function App() {
                 strokeWidth="4"
                 strokeLinejoin="round"
               />
-              {/* Letra 'S' de Soletra */}
               <path
                 d="M58 33C55 30 44 29 42 35C40 41 60 41 58 50C56 56 46 57 41 53"
                 stroke="#fbbf24"
@@ -1167,7 +1215,6 @@ function App() {
                 strokeLinecap="round"
                 strokeLinejoin="round"
               />
-              {/* Ondas Sonoras */}
               <path
                 d="M68 38C70 41 70 45 68 48"
                 stroke="#ffffff"
@@ -1183,21 +1230,13 @@ function App() {
             </svg>
           </div>
           <div>
-            {/* <h1 className="text-2xl font-extrabold font-brand tracking-wide text-white flex items-center gap-2">
-              <>
-                <span className="text-[#c7f9f5]">Soletra</span>
-                <span className="text-amber-300">Aí</span>
-                <span className="text-[#c7f9f5]"> - Amélia</span>
-              </>
-            </h1> */}
             <h1 className="text-2xl font-extrabold font-brand tracking-wide text-white flex items-center">
               <span className="text-[#c7f9f5]">Soletra</span>
               <span className="text-amber-300">Aí</span>
               <span className="text-[#c7f9f5] ml-1.5"> - Amélia</span>
             </h1>
             <p className="text-xs font-medium text-[#c7f9f5]">
-              {/* Desafio de Soletração e Pronúncia */} Prof.° Anderson S. -
-              2026
+              Prof.° Anderson S. - 2026
             </p>
           </div>
         </div>
@@ -1630,7 +1669,6 @@ function App() {
                         : "Ops! Incorreto"}
                     </h3>
 
-                    {/* Palavra correta com desfoque e duplo clique para revelar */}
                     <div className="my-4">
                       <span
                         onDoubleClick={() => setShowRevealedWord(true)}
@@ -2039,10 +2077,6 @@ function App() {
                 <h2 className="text-2xl font-extrabold font-brand text-[#0b4e48]">
                   Dicionário de Soletração
                 </h2>
-                {/* <p className="text-xs text-slate-600">
-                  Explore as palavras cadastradas, estude significados e ouça a
-                  pronúncia oficial
-                </p> */}
               </div>
               <div className="flex items-center gap-2 flex-wrap">
                 <div className="text-xs font-bold link-count-badge px-3 py-1.5 rounded-full">
@@ -2127,9 +2161,6 @@ function App() {
               <h2 className="text-2xl font-extrabold font-brand text-[#0b4e48]">
                 Adicionar Palavras Personalizadas
               </h2>
-              {/* <p className="text-xs text-slate-600">
-                Crie suas próprias listas de estudo para treinar com a turma!
-              </p> */}
             </div>
 
             <form
@@ -2393,7 +2424,6 @@ function App() {
                     const defaultIds = new Set(defaultList.map((s) => s.id));
 
                     if (!newValue) {
-                      // Remove os alunos padrão e mantém os manuais
                       const manualOnly = students.filter(
                         (s) => !defaultIds.has(s.id),
                       );
@@ -2405,7 +2435,6 @@ function App() {
                         setActiveStudentId(manualOnly[0].id);
                       }
                     } else {
-                      // Restaura os alunos padrão somados aos manuais
                       const manualOnly = students.filter(
                         (s) => !defaultIds.has(s.id),
                       );
@@ -2503,6 +2532,47 @@ function App() {
                   Define se as palavras já soletradas continuam disponíveis no
                   sorteio das próximas rodadas.
                 </p>
+              </div>
+
+              <div className="p-4 rounded-xl bg-[#f0f8f7] border border-teal-200 space-y-3">
+                <div>
+                  <div className="font-bold text-sm text-slate-800">
+                    Resetar Palavras Sorteadas
+                  </div>
+                  <div className="text-xs text-slate-500">
+                    Liberar palavras que já foram sorteadas e removidas durante
+                    o jogo.
+                  </div>
+                </div>
+
+                <div className="flex flex-wrap gap-2 pt-1">
+                  {selectedGradeFilter !== "Todas" ? (
+                    <button
+                      type="button"
+                      onClick={() =>
+                        handleClearUsedWordsForGrade(selectedGradeFilter)
+                      }
+                      className="px-3 py-2 bg-[#0b4e48] hover:bg-[#136c64] text-white text-xs font-bold rounded-lg transition shadow-sm"
+                    >
+                      Resetar turma: {selectedGradeFilter} (
+                      {(usedWordsByGrade[selectedGradeFilter] || []).length}{" "}
+                      usadas)
+                    </button>
+                  ) : (
+                    <span className="text-xs text-slate-500 italic">
+                      Selecione uma turma no filtro superior para resetar
+                      individualmente.
+                    </span>
+                  )}
+
+                  <button
+                    type="button"
+                    onClick={handleClearAllUsedWords}
+                    className="px-3 py-2 bg-red-600 hover:bg-red-700 text-white text-xs font-bold rounded-lg transition ml-auto shadow-sm"
+                  >
+                    Resetar Todas as Turmas
+                  </button>
+                </div>
               </div>
 
               <div className="pt-2 border-t border-slate-200 space-y-3">
