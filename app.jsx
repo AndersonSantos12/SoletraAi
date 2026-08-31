@@ -240,6 +240,38 @@ const Icon = ({ name, className = "w-5 h-5" }) => {
         <path d="M12 7v5l4 2" />
       </svg>
     ),
+    download: (
+      <svg
+        xmlns="http://www.w3.org/2000/svg"
+        className={className}
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="2"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      >
+        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+        <polyline points="7 10 12 15 17 10" />
+        <line x1="12" x2="12" y1="15" y2="3" />
+      </svg>
+    ),
+    upload: (
+      <svg
+        xmlns="http://www.w3.org/2000/svg"
+        className={className}
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="2"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      >
+        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+        <polyline points="17 8 12 3 7 8" />
+        <line x1="12" x2="12" y1="3" y2="15" />
+      </svg>
+    ),
   };
   return icons[name] || null;
 };
@@ -363,7 +395,6 @@ const AVATARS = window.APP_DATA?.AVATARS || [
 const { useState, useEffect, useRef } = React;
 
 function App() {
-  // Trava de desativação (Altere para true quando quiser desativar o aplicativo permanentemente)
   const APP_DISABLED = false;
 
   if (APP_DISABLED) {
@@ -427,22 +458,19 @@ function App() {
   });
 
   const [students, setStudents] = useState(() => {
-    const saved = localStorage.getItem("soletrando_students");
-    if (saved) {
-      try {
+    try {
+      const saved = localStorage.getItem("soletrando_students");
+      if (saved) {
         const parsed = JSON.parse(saved);
         if (Array.isArray(parsed) && parsed.length > 0) {
           return parsed;
         }
-      } catch (e) {
-        console.error(e);
       }
+    } catch (e) {
+      console.error(e);
     }
-    const shouldLoad = localStorage.getItem("soletrando_load_default_students");
-    const isEnabled = shouldLoad !== null ? JSON.parse(shouldLoad) : true;
-    return isEnabled
-      ? window.APP_DATA?.DEFAULT_STUDENTS || DEFAULT_STUDENTS
-      : [];
+    const defaultList = window.APP_DATA?.DEFAULT_STUDENTS || DEFAULT_STUDENTS;
+    return defaultList;
   });
 
   const [activeStudentId, setActiveStudentId] = useState(() => {
@@ -512,6 +540,7 @@ function App() {
 
   const inputRef = useRef(null);
   const importFileRef = useRef(null);
+  const importBackupRef = useRef(null);
 
   useEffect(() => {
     const updateVoices = () => {
@@ -666,6 +695,57 @@ function App() {
       title: "Tudo Liberado!",
       body: "O histórico de palavras usadas em todas as turmas foi resetado.",
     });
+  };
+
+  const handleExportBackup = () => {
+    const backupData = {
+      students,
+      usedWordsByGrade,
+      wordsList,
+      loadDefaultStudents,
+      wordRemovalMode,
+      exportedAt: new Date().toISOString(),
+    };
+
+    const blob = new Blob([JSON.stringify(backupData, null, 2)], {
+      type: "application/json",
+    });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement("a");
+    const dateStr = new Date().toLocaleDateString("pt-BR").replace(/\//g, "-");
+    a.href = url;
+    a.download = `backup_soletra_ai_${dateStr}.json`;
+    a.click();
+    URL.revokeObjectURL(url);
+    audioFX.playCorrect();
+  };
+
+  const handleImportBackup = async (e) => {
+    const file = e.target.files?.[0];
+    e.target.value = "";
+    if (!file) return;
+
+    try {
+      const data = JSON.parse(await file.text());
+
+      if (Array.isArray(data.students)) setStudents(data.students);
+      if (data.usedWordsByGrade) setUsedWordsByGrade(data.usedWordsByGrade);
+      if (Array.isArray(data.wordsList)) setWordsList(data.wordsList);
+      if (typeof data.loadDefaultStudents === "boolean")
+        setLoadDefaultStudents(data.loadDefaultStudents);
+      if (data.wordRemovalMode) setWordRemovalMode(data.wordRemovalMode);
+
+      setModalMessage({
+        title: "Backup Restaurado!",
+        body: "Todos os alunos, pontuações, palavras usadas e listas foram restaurados com sucesso!",
+      });
+      audioFX.playCorrect();
+    } catch (err) {
+      setModalMessage({
+        title: "Falha na Restauração",
+        body: "O arquivo selecionado não é um backup JSON válido do SoletraAí.",
+      });
+    }
   };
 
   const startNewRound = () => {
@@ -2595,6 +2675,46 @@ function App() {
                     className="px-3 py-2 bg-red-600 hover:bg-red-700 text-white text-xs font-bold rounded-lg transition ml-auto shadow-sm"
                   >
                     Resetar Todas as Turmas
+                  </button>
+                </div>
+              </div>
+
+              <div className="p-4 rounded-xl bg-[#f0f8f7] border border-teal-200 space-y-3">
+                <div>
+                  <div className="font-bold text-sm text-slate-800">
+                    Backup & Restauração de Dados
+                  </div>
+                  <div className="text-xs text-slate-500">
+                    Salve um arquivo no computador/celular para nunca perder o
+                    placar das turmas.
+                  </div>
+                </div>
+
+                <div className="flex flex-wrap gap-2 pt-1">
+                  <button
+                    type="button"
+                    onClick={handleExportBackup}
+                    className="flex items-center gap-1.5 px-3.5 py-2 bg-[#0b4e48] hover:bg-[#136c64] text-white text-xs font-bold rounded-lg transition shadow-sm"
+                  >
+                    <Icon name="download" className="w-3.5 h-3.5" />
+                    Baixar Backup (JSON)
+                  </button>
+
+                  <input
+                    ref={importBackupRef}
+                    type="file"
+                    accept="application/json,.json"
+                    onChange={handleImportBackup}
+                    className="hidden"
+                  />
+
+                  <button
+                    type="button"
+                    onClick={() => importBackupRef.current?.click()}
+                    className="flex items-center gap-1.5 px-3.5 py-2 bg-[#5a2d70] hover:bg-[#71398c] text-white text-xs font-bold rounded-lg transition shadow-sm"
+                  >
+                    <Icon name="upload" className="w-3.5 h-3.5" />
+                    Restaurar Backup (Upload)
                   </button>
                 </div>
               </div>
