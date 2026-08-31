@@ -1912,7 +1912,7 @@ function App() {
                     type="submit"
                     className="w-full py-3 bg-[#0b4e48] hover:bg-[#136c64] text-white font-extrabold text-sm rounded-lg transition shadow"
                   >
-                    ➕ Salvar Cadastro de Aluno
+                    Salvar Cadastro de Aluno
                   </button>
                 </form>
               </div>
@@ -2354,7 +2354,7 @@ function App() {
                 type="submit"
                 className="px-6 py-2.5 bg-[#0b4e48] hover:bg-[#136c64] text-white text-sm font-bold rounded-lg transition shadow"
               >
-                ➕ Salvar Palavra na Lista
+                Salvar Palavra na Lista
               </button>
             </form>
 
@@ -2405,7 +2405,7 @@ function App() {
                     type="submit"
                     className="w-full px-6 py-2.5 bg-[#0b4e48] hover:bg-[#136c64] text-white text-sm font-bold rounded-lg transition shadow"
                   >
-                    ➕ Adicionar lista
+                    Adicionar lista
                   </button>
                 </div>
               </div>
