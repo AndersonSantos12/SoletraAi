@@ -363,6 +363,30 @@ const AVATARS = window.APP_DATA?.AVATARS || [
 const { useState, useEffect, useRef } = React;
 
 function App() {
+  // Trava de desativação (Altere para true quando quiser desativar o aplicativo permanentemente)
+  const APP_DISABLED = false;
+
+  if (APP_DISABLED) {
+    return (
+      <div className="min-h-screen flex items-center justify-center bg-slate-900 text-white p-6 text-center">
+        <div className="max-w-md space-y-4 bg-slate-800 p-8 rounded-2xl border border-red-500/30 shadow-2xl">
+          <div className="text-5xl">🚫</div>
+          <h1 className="text-2xl font-black text-red-400">
+            Aplicativo Desativado
+          </h1>
+          <p className="text-sm text-slate-300 leading-relaxed">
+            Esta versão do <strong>SoletraAí</strong> foi encerrada e
+            descontinuada.
+          </p>
+          <p className="text-xs text-slate-400">
+            Por favor, desinstale o aplicativo do seu dispositivo ou remova o
+            atalho da tela inicial.
+          </p>
+        </div>
+      </div>
+    );
+  }
+
   const [activeTab, setActiveTab] = useState("play");
   const [mode, setMode] = useState("classic");
   const [difficulty, setDifficulty] = useState("Todos");

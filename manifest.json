@@ -1,0 +1,24 @@
+{
+  "name": "SoletraAí - Amélia",
+  "short_name": "SoletraAí",
+  "description": "Aplicativo de Soletração Educacional",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0b4e48",
+  "theme_color": "#0b4e48",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "seletraai.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "seletraai.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

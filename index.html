@@ -6,6 +6,16 @@
     <title>SoletraAí</title>
     <link rel="icon" type="image/png" href="seletraai.png" />
 
+    <!-- Configurações PWA -->
+    <link rel="manifest" href="manifest.json" />
+    <meta name="theme-color" content="#0b4e48" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta
+      name="apple-mobile-web-app-status-bar-style"
+      content="black-translucent"
+    />
+    <link rel="apple-touch-icon" href="seletraai.png" />
+
     <script src="https://cdn.tailwindcss.com"></script>
     <script
       src="https://unpkg.com/react@18/umd/react.production.min.js"
@@ -27,5 +37,24 @@
     <div id="root"></div>
     <script src="data.js"></script>
     <script type="text/babel" src="app.jsx"></script>
+
+    <!-- Registro do Service Worker -->
+    <script>
+      if ("serviceWorker" in navigator) {
+        window.addEventListener("load", () => {
+          navigator.serviceWorker
+            .register("/sw.js")
+            .then((reg) =>
+              console.log(
+                "PWA Service Worker registrado com sucesso!",
+                reg.scope,
+              ),
+            )
+            .catch((err) =>
+              console.error("Falha ao registrar Service Worker:", err),
+            );
+        });
+      }
+    </script>
   </body>
 </html>
