@@ -5,30 +5,28 @@ window.APP_DATA = {
       word: "Banana",
       difficulty: "1",
       category: "Substantivo",
-      definition:
-        "Fruta alongada, de polpa doce e casca amarela quando madura.",
+      definition: "fruta amarela.",
       example: "Ele comeu uma banana no café da manhã.",
     },
     {
       word: "Caneta",
       difficulty: "1",
       category: "Substantivo",
-      definition: "Instrumento com tinta usado para escrever ou desenhar.",
+      definition: "objeto para escrever.",
       example: "Esqueci minha caneta azul em cima da mesa.",
     },
     {
       word: "Dezena",
       difficulty: "1",
       category: "Substantivo",
-      definition: "Conjunto composto por dez unidades.",
+      definition: "conjunto de dez.",
       example: "O professor pediu uma dezena de exercícios prontos.",
     },
     {
       word: "Farofa",
       difficulty: "1",
       category: "Substantivo",
-      definition:
-        "Prato típico feito de farinha de mandioca ou de milho refogada na gordura com temperos.",
+      definition: "alimento feito com farinha.",
       example:
         "O churrasco de domingo estava acompanhado de uma deliciosa farofa.",
     },
@@ -36,234 +34,217 @@ window.APP_DATA = {
       word: "Hora",
       difficulty: "1",
       category: "Substantivo",
-      definition: "Unidade de medida de tempo correspondente a 60 minutos.",
+      definition: "unidade de tempo.",
       example: "Falta apenas uma hora para a aula começar.",
     },
     {
       word: "Lixo",
       difficulty: "1",
       category: "Substantivo",
-      definition: "Resíduos descartados, materiais considerados sem utilidade.",
+      definition: "aquilo que é descartado.",
       example: "Lembre-se de colocar o saco de lixo para fora da casa.",
     },
     {
       word: "Mamão",
       difficulty: "1",
       category: "Substantivo",
-      definition:
-        "Fruto carnoso do mamoeiro, de polpa alaranjada e sementes pretas.",
+      definition: "fruta.",
       example: "Cortei metade de um mamão para comer com aveia.",
     },
     {
       word: "Noite",
       difficulty: "1",
       category: "Substantivo",
-      definition: "Período de escuridão entre o pôr do sol e o amanhecer.",
+      definition: "período sem luz solar.",
       example: "O céu estava estrelado durante a noite.",
     },
     {
       word: "Pirulito",
       difficulty: "1",
       category: "Substantivo",
-      definition: "Doce rígido preso a um palito plástico ou de madeira.",
+      definition: "doce preso a um palito.",
       example: "A menina ganhou um pirulito de morango do dentista.",
     },
     {
       word: "Xícara",
       difficulty: "1",
       category: "Substantivo",
-      definition:
-        "Pequeno recipiente com asa, geralmente de louça, usado para bebidas quentes.",
+      definition: "recipiente para bebidas.",
       example: "Tomei uma xícara de café bem quente pela manhã.",
     },
     {
       word: "Azedo",
       difficulty: "1",
       category: "Adjetivo",
-      definition: "Que tem sabor ácido ou que sofreu fermentação indesejada.",
+      definition: "de sabor ácido.",
       example: "O suco de limão ficou excessivamente azedo.",
     },
     {
       word: "Beijo",
       difficulty: "1",
       category: "Substantivo",
-      definition: "Toque carinhoso ou afetuoso feito com os lábios.",
+      definition: "demonstração de afeto.",
       example: "A mãe deu um beijo de boa noite no filho.",
     },
     {
       word: "Coleira",
       difficulty: "1",
       category: "Substantivo",
-      definition:
-        "Tira de couro, tecido ou metal colocada ao redor do pescoço de animais.",
+      definition: "objeto colocado no pescoço de animais.",
       example: "Coloquei a coleira no cachorro antes de passear na rua.",
     },
     {
       word: "Dúzia",
       difficulty: "1",
       category: "Substantivo",
-      definition: "Conjunto composto por doze unidades.",
+      definition: "conjunto de doze.",
       example: "Comprei uma dúzia de ovos frescos na feira.",
     },
     {
       word: "Goiaba",
       difficulty: "1",
       category: "Substantivo",
-      definition:
-        "Fruto da goiabeira, de polpa avermelhada ou branca e repleto de pequenas sementes.",
+      definition: "fruta.",
       example: "Apanhei uma goiaba madura direto da árvore.",
     },
     {
       word: "Humano",
       difficulty: "1",
-      category: "Substantivo",
-      definition: "Indivíduo pertencente à espécie humana; relativo ao homem.",
+      category: "Adjetivo",
+      definition: "relativo ao ser humano.",
       example: "O corpo humano é uma máquina biológica impressionante.",
     },
     {
       word: "Jabuti",
       difficulty: "1",
       category: "Substantivo",
-      definition:
-        "Réptil terrestre da ordem dos quelônios, com carapaça convexa e patas adaptadas para andar na terra.",
+      definition: "réptil terrestre.",
       example: "O jabuti caminhava lentamente pelo gramado do sítio.",
     },
     {
       word: "Moeda",
       difficulty: "1",
       category: "Substantivo",
-      definition:
-        "Peça metálica cunhada utilizada como meio de pagamento; unidade monetária.",
+      definition: "dinheiro em forma metálica.",
       example: "Achei uma moeda de cinquenta centavos no bolso da calça.",
     },
     {
       word: "Novela",
       difficulty: "1",
       category: "Substantivo",
-      definition:
-        "Narrativa literária mais curta que o romance; folhetim transmitido em capítulos na televisão.",
+      definition: "história apresentada em capítulos.",
       example: "Minha avó assiste à novela todas as noites após o jantar.",
     },
     {
       word: "Oito",
       difficulty: "1",
       category: "Numeral",
-      definition: "Número natural que sucede o sete e antecede o nove.",
+      definition: "número 8.",
       example: "O relógio marcou exatamente oito horas.",
     },
     {
       word: "Roupa",
       difficulty: "1",
       category: "Substantivo",
-      definition:
-        "Qualquer peça de vestuário confeccionada em tecido usada para cobrir o corpo.",
+      definition: "peça usada para vestir.",
       example: "Pendurei a roupa molhada no varal para secar.",
     },
     {
       word: "Sabão",
       difficulty: "1",
       category: "Substantivo",
-      definition:
-        "Produto obtido pela saponificação de gorduras, usado para higienização e limpeza.",
+      definition: "produto usado para limpar.",
       example: "Lave as mãos com água e sabão antes de comer.",
     },
     {
       word: "Zero",
       difficulty: "1",
       category: "Numeral",
-      definition: "Algarismo que representa a ausência de quantidade; nulo.",
+      definition: "número que representa ausência de quantidade.",
       example: "A temperatura caiu para zero grau durante a madrugada.",
     },
     {
       word: "Tucano",
       difficulty: "1",
       category: "Substantivo",
-      definition: "Ave silvestre de plumagem vistosa e bico grande e colorido.",
+      definition: "ave de bico grande.",
       example: "Um tucano pousou no galho mais alto da mangueira.",
     },
     {
       word: "Xarope",
       difficulty: "1",
       category: "Substantivo",
-      definition:
-        "Solução líquida e densa à base de água e açúcar, frequentemente usada para fins medicinais.",
+      definition: "medicamento líquido.",
       example: "O médico receitou um xarope para aliviar a tosse forte.",
     },
     {
       word: "Quiabo",
       difficulty: "1",
       category: "Substantivo",
-      definition:
-        "Fruto verde e alongado do quiabeiro, muito utilizado na culinária.",
+      definition: "vegetal comestível.",
       example: "O frango cozido com quiabo estava saboroso.",
     },
     {
       word: "Barriga",
       difficulty: "1",
       category: "Substantivo",
-      definition: "Região abdominal do corpo; abdômen ou ventre.",
+      definition: "parte do corpo.",
       example: "Sentiu dores na barriga depois de comer rápido demais.",
     },
     {
       word: "Pássaro",
       difficulty: "1",
       category: "Substantivo",
-      definition:
-        "Ave de pequeno ou médio porte, provida de asas, penas e bico.",
+      definition: "ave.",
       example: "O pássaro cantava suavemente na janela do quarto.",
     },
     {
       word: "Tesoura",
       difficulty: "1",
       category: "Substantivo",
-      definition:
-        "Instrumento cortante formado por duas lâminas articuladas que se movem em torno de um eixo.",
+      definition: "objeto usado para cortar.",
       example: "Usei a tesoura sem ponta para recortar a folha de papel.",
     },
     {
       word: "Chapéu",
       difficulty: "1",
       category: "Substantivo",
-      definition:
-        "Acessório usado na cabeça com copa e abas para proteção solar ou adorno.",
+      definition: "acessório usado na cabeça.",
       example: "Ele colocou o chapéu de palha para caminhar sob o sol forte.",
     },
     {
       word: "Rainha",
       difficulty: "1",
       category: "Substantivo",
-      definition: "Mulher soberana de um reino ou esposa do rei.",
+      definition: "mulher que reina.",
       example: "A rainha discursou solenemente para toda a população do país.",
     },
     {
       word: "Agulha",
       difficulty: "1",
       category: "Substantivo",
-      definition:
-        "Haste fina de metal pontiaguda com orifício para passar linha de costura.",
+      definition: "objeto fino usado para costurar.",
       example: "Passei o fio pela agulha para remendar a costura da camisa.",
     },
     {
       word: "Tartaruga",
       difficulty: "1",
       category: "Substantivo",
-      definition: "Réptil de carapaça óssea que habita ambientes aquáticos.",
+      definition: "réptil com casco.",
       example: "Vimos uma tartaruga marinha nadando próxima aos corais.",
     },
     {
       word: "Fósforo",
       difficulty: "1",
       category: "Substantivo",
-      definition:
-        "Pequeno palito com substância inflamável na ponta usado para produzir fogo.",
+      definition: "objeto usado para produzir fogo.",
       example: "Riscou um fósforo para acender a vela durante o apagão.",
     },
     {
       word: "Feliz",
       difficulty: "1",
       category: "Adjetivo",
-      definition:
-        "Que experimenta contentamento, alegria, bem-estar ou satisfação.",
+      definition: "que sente alegria.",
       example:
         "Ela ficou extremamente feliz ao receber a notícia da aprovação.",
     },
@@ -271,23 +252,21 @@ window.APP_DATA = {
       word: "Globo",
       difficulty: "1",
       category: "Substantivo",
-      definition: "Objeto esférico; representação esférica do planeta Terra.",
+      definition: "objeto em forma de esfera.",
       example: "O professor girou o globo terrestre para apontar os oceanos.",
     },
     {
       word: "Volante",
       difficulty: "1",
       category: "Substantivo",
-      definition:
-        "Roda manual usada para conduzir a direção de um veículo automotor.",
+      definition: "direção de um veículo.",
       example: "Segure o volante com as duas mãos ao dirigir na rodovia.",
     },
     {
       word: "Pincel",
       difficulty: "1",
       category: "Substantivo",
-      definition:
-        "Instrumento composto de cerdas presas a um cabo, utilizado para pintar.",
+      definition: "instrumento para pintar.",
       example:
         "O artista molhou o pincel na tinta a óleo antes de iniciar o quadro.",
     },
@@ -295,47 +274,42 @@ window.APP_DATA = {
       word: "Livro",
       difficulty: "1",
       category: "Substantivo",
-      definition:
-        "Obra impressa ou manuscrita composta por folhas encadernadas.",
+      definition: "conjunto de páginas escritas.",
       example: "Li aquele livro inteiro durante o fim de semana.",
     },
     {
       word: "Flor",
       difficulty: "1",
       category: "Substantivo",
-      definition:
-        "Órgão reprodutivo característico das plantas, geralmente colorido e perfumado.",
+      definition: "parte reprodutiva de muitas plantas.",
       example: "Uma flor vermelha brotou no canteiro central do jardim.",
     },
     {
       word: "Cenoura",
       difficulty: "1",
       category: "Substantivo",
-      definition: "Raiz tuberosa e comestível de coloração alaranjada.",
+      definition: "raiz comestível.",
       example: "Ralei a cenoura crua para colocar na salada do almoço.",
     },
     {
       word: "Umbigo",
       difficulty: "1",
       category: "Substantivo",
-      definition:
-        "Cicatriz no centro do abdômen resultante da queda do cordão umbilical.",
+      definition: "marca no centro da barriga.",
       example: "O bebê apontou com curiosidade para o próprio umbigo.",
     },
     {
       word: "Colégio",
       difficulty: "1",
       category: "Substantivo",
-      definition:
-        "Estabelecimento de ensino onde se ministram aulas escolares.",
+      definition: "instituição de ensino.",
       example: "As aulas no colégio começam pontualmente às sete da manhã.",
     },
     {
       word: "Guerra",
       difficulty: "1",
       category: "Substantivo",
-      definition:
-        "Conflito armado organizado entre países, nações ou grupos sociais.",
+      definition: "conflito entre grupos ou países.",
       example:
         "Os tratados internacionais buscam evitar a eclosão de uma nova guerra.",
     },
@@ -343,183 +317,105 @@ window.APP_DATA = {
       word: "Creme",
       difficulty: "1",
       category: "Substantivo",
-      definition:
-        "Substância pastosa ou emulsionada para uso culinário ou cosmético.",
+      definition: "substância pastosa.",
       example: "Apliquei um creme hidratante nas mãos ressecadas pelo frio.",
     },
     {
       word: "Vidro",
       difficulty: "1",
       category: "Substantivo",
-      definition:
-        "Material duro, transparente e frágil obtido pela fusão de sílica.",
+      definition: "material duro e transparente.",
       example: "A janela de vidro quebrou com a força do vento.",
     },
     {
       word: "Grama",
       difficulty: "1",
       category: "Substantivo",
-      definition: "Relva ou conjunto de plantas rasteiras que cobrem o solo.",
+      definition: "unidade de massa ou tipo de planta.",
       example: "O jardineiro cortou toda a grama do quintal ontem.",
     },
     {
       word: "Planeta",
       difficulty: "1",
       category: "Substantivo",
-      definition:
-        "Corpo celeste sem luz própria que orbita ao redor de uma estrela.",
+      definition: "corpo celeste que orbita uma estrela.",
       example: "A Terra é o terceiro planeta mais próximo do Sol.",
     },
     {
       word: "Bloco",
       difficulty: "1",
       category: "Substantivo",
-      definition:
-        "Massa sólida e compacta; conjunto de folhas de papel agrupadas.",
+      definition: "conjunto compacto de objetos.",
       example: "Anotei o recado importante em um bloco de notas.",
     },
     {
       word: "Clínica",
       difficulty: "1",
       category: "Substantivo",
-      definition:
-        "Estabelecimento de saúde destinado a consultas e tratamentos médicos.",
+      definition: "local de atendimento à saúde.",
       example: "Marquei a consulta médica na clínica próxima de casa.",
     },
     {
       word: "Escola",
       difficulty: "1",
       category: "Substantivo",
-      definition:
-        "Instituição destinada ao ensino coletivo e à formação educacional.",
+      definition: "instituição de ensino.",
       example: "As crianças caminham juntas todos os dias para ir à escola.",
     },
     {
       word: "Cachorro",
       difficulty: "1",
       category: "Substantivo",
-      definition:
-        "Mamífero quadrúpede domesticado da família dos canídeos; cão.",
+      definition: "animal doméstico.",
       example: "O cachorro latiu alegremente ao ver o dono chegar do trabalho.",
     },
     {
       word: "Janela",
       difficulty: "1",
       category: "Substantivo",
-      definition:
-        "Abertura em paredes para proporcionar ventilação e iluminação aos ambientes.",
+      definition: "abertura em uma parede.",
       example: "Abri a janela para deixar o ar fresco entrar no quarto.",
     },
     {
       word: "Chuva",
       difficulty: "1",
       category: "Substantivo",
-      definition:
-        "Precipitação de água em estado líquido decorrente da condensação do vapor atmosférico.",
+      definition: "água que cai das nuvens.",
       example: "A chuva forte alagou as principais ruas da cidade.",
     },
     {
       word: "Jardim",
       difficulty: "1",
       category: "Substantivo",
-      definition:
-        "Terreno cultivado com plantas ornamentais, flores e árvores.",
+      definition: "espaço com plantas e flores.",
       example: "Ele passa as manhãs de sábado cuidando das rosas no jardim.",
     },
     {
       word: "Boneca",
       difficulty: "1",
       category: "Substantivo",
-      definition: "Brinquedo que representa a figura humana.",
+      definition: "brinquedo em forma humana.",
       example: "A menina vestiu a boneca com um lindo vestido azul.",
     },
     {
       word: "Amizade",
       difficulty: "1",
       category: "Substantivo",
-      definition: "Relação de afeto, lealdade e apreço mútuo entre as pessoas.",
+      definition: "relação de afeto.",
       example: "Eles mantêm uma sólida amizade desde os tempos de infância.",
-    },
-    {
-      word: "Família",
-      difficulty: "1",
-      category: "Substantivo",
-      definition:
-        "Conjunto de pessoas unidas por laços de sangue, parentesco ou afinidade afetiva.",
-      example: "Reuni toda a família para o tradicional almoço de domingo.",
     },
     {
       word: "Professor",
       difficulty: "1",
       category: "Substantivo",
-      definition:
-        "Profissional qualificado que ensina uma disciplina, ciência ou arte.",
+      definition: "profissional que ensina.",
       example: "O professor explicou a matéria com muita clareza para a turma.",
-    },
-    {
-      word: "Biblioteca",
-      difficulty: "1",
-      category: "Substantivo",
-      definition:
-        "Local destinado à guarda, catalogação e empréstimo de acervos de livros.",
-      example:
-        "Fui até a biblioteca para consultar livros sobre história medieval.",
-    },
-    {
-      word: "Computador",
-      difficulty: "1",
-      category: "Substantivo",
-      definition:
-        "Dispositivo eletrônico capaz de processar, armazenar e exibir informações digitais.",
-      example:
-        "Ele ligou o computador para começar o expediente de trabalho remoto.",
-    },
-    {
-      word: "Bicicleta",
-      difficulty: "1",
-      category: "Substantivo",
-      definition:
-        "Veículo de propulsão humana dotado de duas rodas alinhadas movidas por pedais.",
-      example:
-        "O menino aprendeu a andar de bicicleta sem o auxílio das rodinhas.",
-    },
-    {
-      word: "Cozinha",
-      difficulty: "1",
-      category: "Substantivo",
-      definition:
-        "Cômodo ou espaço destinado ao preparo de alimentos e refeições.",
-      example: "O cheiro de bolo assando invadiu toda a cozinha.",
-    },
-    {
-      word: "Passarinho",
-      difficulty: "1",
-      category: "Substantivo",
-      definition: "Pequena ave silvestre ou de estimação.",
-      example: "Um passarinho amarelo fez seu ninho no beiral do telhado.",
-    },
-    {
-      word: "Borboleta",
-      difficulty: "1",
-      category: "Substantivo",
-      definition:
-        "Inseto com quatro asas cobertas de escamas de cores variadas e vistosas.",
-      example: "A borboleta pousou suavemente sobre as pétalas da margarida.",
-    },
-    {
-      word: "Estudante",
-      difficulty: "1",
-      category: "Substantivo",
-      definition:
-        "Pessoa dedicada aos estudos em um curso ou estabelecimento educacional.",
-      example: "O estudante revisou todas as anotações antes da prova final.",
     },
     {
       word: "Caderno",
       difficulty: "1",
       category: "Substantivo",
-      definition:
-        "Conjunto de folhas de papel encadernadas usado para anotações e escrita.",
+      definition: "conjunto de folhas para escrever.",
       example:
         "Anotei as orientações importantes na primeira página do caderno.",
     },
@@ -527,16 +423,14 @@ window.APP_DATA = {
       word: "Mochila",
       difficulty: "1",
       category: "Substantivo",
-      definition:
-        "Bolsa resistente com alças duplas projetada para ser transportada nas costas.",
+      definition: "bolsa carregada nas costas.",
       example: "Guardei todo o material escolar pesado dentro da mochila.",
     },
     {
       word: "Lanche",
       difficulty: "1",
       category: "Substantivo",
-      definition:
-        "Pequena refeição rápida feita entre as refeições principais.",
+      definition: "pequena refeição.",
       example:
         "Comi uma maçã e um sanduíche natural durante o lanche da tarde.",
     },
@@ -544,39 +438,28 @@ window.APP_DATA = {
       word: "Coração",
       difficulty: "1",
       category: "Substantivo",
-      definition:
-        "Órgão muscular responsável por bombear o sangue pelo organismo.",
+      definition: "órgão que bombeia sangue.",
       example: "O coração batia acelerado após a corrida no parque.",
     },
     {
       word: "Criança",
       difficulty: "1",
       category: "Substantivo",
-      definition:
-        "Ser humano no período que vai da infância até o início da puberdade.",
+      definition: "pessoa em fase infantil.",
       example: "A criança brincava alegremente na caixa de areia do parque.",
     },
     {
       word: "Cabelo",
       difficulty: "1",
       category: "Substantivo",
-      definition: "Fios queratinizados que revestem o couro cabeludo.",
+      definition: "pelos que crescem na cabeça.",
       example: "Ela cortou o cabelo curto para renovar o visual.",
-    },
-    {
-      word: "Sanduíche",
-      difficulty: "1",
-      category: "Substantivo",
-      definition:
-        "Alimento formado por fatias de pão recheadas com ingredientes variados.",
-      example:
-        "Preparei um sanduíche de queijo com tomate para o almoço rápido.",
     },
     {
       word: "Girafa",
       difficulty: "1",
       category: "Substantivo",
-      definition: "Mamífero herbívoro de pernas e pescoço bastante compridos.",
+      definition: "mamífero de pescoço longo.",
       example:
         "A girafa alcançou as folhas mais altas da árvore com facilidade.",
     },
@@ -584,107 +467,57 @@ window.APP_DATA = {
       word: "Gelo",
       difficulty: "1",
       category: "Substantivo",
-      definition: "Água em estado sólido em razão de baixas temperaturas.",
+      definition: "água em estado sólido.",
       example:
         "Coloquei duas pedras de gelo no copo de limonada para refrescar.",
-    },
-    {
-      word: "História",
-      difficulty: "1",
-      category: "Substantivo",
-      definition:
-        "Ciência dedicada ao estudo do passado; narrativa de eventos reais ou imaginários.",
-      example:
-        "O professor narrou a história da independência durante a aula expositiva.",
     },
     {
       word: "Música",
       difficulty: "1",
       category: "Substantivo",
-      definition:
-        "Arte de combinar sons e pausas de maneira ritmada e harmoniosa.",
+      definition: "combinação organizada de sons.",
       example: "A música suave ajudou a relaxar o ambiente de trabalho.",
-    },
-    {
-      word: "Exame",
-      difficulty: "1",
-      category: "Substantivo",
-      definition:
-        "Análise detalhada, avaliação clínica ou prova de verificação de conhecimentos.",
-      example: "Realizei o exame de sangue preventivo no laboratório central.",
-    },
-    {
-      word: "Exemplo",
-      difficulty: "1",
-      category: "Substantivo",
-      definition:
-        "Caso particular citado para ilustrar, esclarecer ou fundamentar uma regra.",
-      example:
-        "O professor deu um ótimo exemplo prático para esclarecer a fórmula.",
-    },
-    {
-      word: "Exército",
-      difficulty: "1",
-      category: "Substantivo",
-      definition:
-        "Força militar organizada responsável pela defesa terrestre de um Estado.",
-      example:
-        "O exército foi convocado para ajudar no resgate durante a inundação.",
     },
     {
       word: "Chocolate",
       difficulty: "1",
       category: "Substantivo",
-      definition:
-        "Doce ou alimento elaborado a partir da torra e processamento do cacau.",
+      definition: "alimento feito de cacau.",
       example: "Comi um pedaço pequeno de chocolate amargo após a refeição.",
     },
     {
       word: "Chaleira",
       difficulty: "1",
       category: "Substantivo",
-      definition:
-        "Recipiente com bico e asa empregado para aquecer ou ferver líquidos.",
+      definition: "recipiente para aquecer água.",
       example: "O apito da chaleira avisou que a água do chá estava fervendo.",
     },
     {
       word: "Jiboia",
       difficulty: "1",
       category: "Substantivo",
-      definition:
-        "Serpente de grande porte, não peçonhenta, que abate as presas por asfixia.",
+      definition: "serpente não venenosa.",
       example: "A jiboia descansava enrolada em um tronco no meio da floresta.",
     },
     {
       word: "Girassol",
       difficulty: "1",
       category: "Substantivo",
-      definition:
-        "Planta cuja grande flor amarela se movimenta acompanhando o trajeto do sol.",
+      definition: "planta de flor amarela.",
       example: "O campo de girassol formava uma bela paisagem amarelada.",
-    },
-    {
-      word: "Geografia",
-      difficulty: "1",
-      category: "Substantivo",
-      definition:
-        "Ciência que estuda os aspectos físicos da Terra e as transformações feitas pelo ser humano.",
-      example: "Estudamos o relevo brasileiro durante a aula de geografia.",
     },
     {
       word: "Gengibre",
       difficulty: "1",
       category: "Substantivo",
-      definition:
-        "Rizoma subterrâneo aromático e picante muito usado na culinária e medicina.",
+      definition: "planta usada como tempero.",
       example: "Adicionei raspas de gengibre ralado ao suco verde matinal.",
     },
     {
       word: "Gentileza",
       difficulty: "1",
       category: "Substantivo",
-      definition:
-        "Qualidade de quem é cortês, amável e educado com os semelhantes.",
+      definition: "atitude educada e amável.",
       example:
         "Ele tratou todos os clientes com extrema gentileza e paciência.",
     },
@@ -692,76 +525,21 @@ window.APP_DATA = {
       word: "Assunto",
       difficulty: "1",
       category: "Substantivo",
-      definition:
-        "Tema ou matéria central sobre a qual recai uma discussão, texto ou reflexão.",
+      definition: "tema de uma conversa.",
       example: "Esse assunto complexo será debatido na reunião de amanhã.",
     },
     {
       word: "Passagem",
       difficulty: "1",
       category: "Substantivo",
-      definition:
-        "Bilhete de transporte que autoriza uma viagem; ação de passar de um lugar a outro.",
+      definition: "ato ou lugar de passar.",
       example: "Comprei a passagem de ônibus com três semanas de antecedência.",
-    },
-    {
-      word: "Piscina",
-      difficulty: "1",
-      category: "Substantivo",
-      definition:
-        "Tanque artificial contendo água para natação, lazer ou banho.",
-      example: "As crianças passaram a tarde quente mergulhando na piscina.",
-    },
-    {
-      word: "Descoberta",
-      difficulty: "1",
-      category: "Substantivo",
-      definition:
-        "Ato de encontrar, identificar ou revelar algo até então desconhecido.",
-      example:
-        "A descoberta da vacina revolucionou o tratamento daquela doença.",
-    },
-    {
-      word: "Recepção",
-      difficulty: "1",
-      category: "Substantivo",
-      definition:
-        "Ato de acolher visitantes; setor de entrada para atendimento e cadastro.",
-      example: "Apresentei meu documento de identidade na recepção do hotel.",
-    },
-    {
-      word: "Necessário",
-      difficulty: "1",
-      category: "Adjetivo",
-      definition:
-        "Que se faz indispensável, imperativo ou obrigatório para um fim.",
-      example:
-        "É necessário apresentar o comprovante para retirar a encomenda no balcão.",
-    },
-    {
-      word: "Experiência",
-      difficulty: "1",
-      category: "Substantivo",
-      definition:
-        "Conhecimento prático acumulado ao longo do tempo através da vivência.",
-      example:
-        "O candidato tem bastante experiência na área de vendas corporativas.",
-    },
-    {
-      word: "Inteligência",
-      difficulty: "1",
-      category: "Substantivo",
-      definition:
-        "Faculdade de aprender, compreender, raciocinar e solucionar desafios.",
-      example:
-        "Ela usou toda a sua inteligência estratégica para resolver o impasse.",
     },
     {
       word: "Aventura",
       difficulty: "1",
       category: "Substantivo",
-      definition:
-        "Experiência incomum e cheia de desafios, riscos e imprevistos.",
+      definition: "experiência emocionante ou arriscada.",
       example:
         "A trilha pela mata fechada foi uma grande aventura para o grupo.",
     },
@@ -769,8 +547,7 @@ window.APP_DATA = {
       word: "Paisagem",
       difficulty: "1",
       category: "Substantivo",
-      definition:
-        "Extensão territorial ou cenário da natureza visível a partir de um ponto.",
+      definition: "aquilo que pode ser visto em um lugar.",
       example:
         "O mirante no topo da serra proporcionava uma bela paisagem da praia.",
     },
@@ -778,58 +555,28 @@ window.APP_DATA = {
       word: "Mensagem",
       difficulty: "1",
       category: "Substantivo",
-      definition:
-        "Conteúdo ou recado transmitido por texto, fala ou sinal a um interlocutor.",
+      definition: "informação transmitida.",
       example: "Enviei uma mensagem avisando que atrasaria alguns minutos.",
-    },
-    {
-      word: "Paisagismo",
-      difficulty: "1",
-      category: "Substantivo",
-      definition:
-        "Técnica e arte de organizar e ornamentar espaços abertos com plantas e jardins.",
-      example:
-        "O projeto de paisagismo incluiu palmeiras e arbustos floridos na entrada da praça.",
     },
     {
       word: "Silêncio",
       difficulty: "1",
       category: "Substantivo",
-      definition:
-        "Ausência de barulho, ruído ou sons perturbadores; ato de calar-se.",
+      definition: "ausência de sons.",
       example: "O silêncio tomou conta da sala assim que a prova começou.",
-    },
-    {
-      word: "Ansiedade",
-      difficulty: "1",
-      category: "Substantivo",
-      definition:
-        "Estado de inquietação mental acompanhado de receio ou angústia pelo futuro.",
-      example:
-        "A ansiedade aumentou minutos antes de subir ao palco para falar.",
-    },
-    {
-      word: "Horizonte",
-      difficulty: "1",
-      category: "Substantivo",
-      definition:
-        "Linha imaginária e circular no limite da visão em que a terra aparenta tocar o céu.",
-      example: "O navio desapareceu lentamente na linha do horizonte.",
     },
     {
       word: "Semente",
       difficulty: "1",
       category: "Substantivo",
-      definition:
-        "Órgão vegetal que dá origem a uma nova planta após o processo de germinação.",
+      definition: "parte da planta que pode gerar outra.",
       example: "Plantei uma semente de girassol no vaso de barro.",
     },
     {
       word: "Conquista",
       difficulty: "1",
       category: "Substantivo",
-      definition:
-        "Ato de alcançar um objetivo após superação de desafios e dedicação.",
+      definition: "algo alcançado.",
       example:
         "A formatura foi a conquista de muitos anos de dedicação e estudo.",
     },
@@ -837,10 +584,68 @@ window.APP_DATA = {
       word: "Vizinhança",
       difficulty: "1",
       category: "Substantivo",
-      definition:
-        "Conjunto dos moradores ou proximidade espacial entre residências de uma mesma área.",
+      definition: "região próxima onde se mora.",
       example:
         "Toda a vizinhança se mobilizou para reformar a praça do bairro.",
+    },
+    {
+      word: "Piscina",
+      difficulty: "1",
+      category: "Substantivo",
+      definition: "local com água para nadar.",
+      example: "As crianças passaram a tarde quente mergulhando na piscina.",
+    },
+    {
+      word: "Descoberta",
+      difficulty: "1",
+      category: "Substantivo",
+      definition: "ato de encontrar ou conhecer algo.",
+      example:
+        "A descoberta da vacina revolucionou o tratamento daquela doença.",
+    },
+    {
+      word: "Necessário",
+      difficulty: "1",
+      category: "Adjetivo",
+      definition: "que é preciso.",
+      example:
+        "É necessário apresentar o comprovante para retirar a encomenda no balcão.",
+    },
+    {
+      word: "Macete",
+      difficulty: "1",
+      category: "Substantivo",
+      definition: "dica ou truque.",
+      example: "Ele ensinou um macete fácil para resolver cálculos de divisão.",
+    },
+    {
+      word: "Licença",
+      difficulty: "1",
+      category: "Substantivo",
+      definition: "permissão.",
+      example: "Ele pediu licença antes de entrar na sala do diretor.",
+    },
+    {
+      word: "Promessa",
+      difficulty: "1",
+      category: "Substantivo",
+      definition: "compromisso de fazer algo.",
+      example: "Cumpriu a promessa de estudar todos os dias.",
+    },
+    {
+      word: "Surpresa",
+      difficulty: "1",
+      category: "Substantivo",
+      definition: "acontecimento inesperado.",
+      example: "A festa de aniversário foi uma grande surpresa para ele.",
+    },
+    {
+      word: "Experiência",
+      difficulty: "1",
+      category: "Substantivo",
+      definition: "conhecimento adquirido na prática.",
+      example:
+        "O candidato tem bastante experiência na área de vendas corporativas.",
     },
 
     // --- NÍVEL 2 ---
@@ -848,1369 +653,1496 @@ window.APP_DATA = {
       word: "Cabeleireiro",
       difficulty: "2",
       category: "Substantivo",
-      definition:
-        "Profissional que corta, penteia, trata ou cuida dos cabelos.",
-      example:
-        "Ele marcou um horário no cabeleireiro para cortar o cabelo antes da festa.",
+      definition: "profissional que cuida dos cabelos.",
+      example: "Ele marcou um horário no cabeleireiro para cortar o cabelo.",
     },
     {
       word: "Advogado",
       difficulty: "2",
       category: "Substantivo",
-      definition:
-        "Profissional formado em Direito e habilitado para prestar assistência jurídica e representar clientes em juízo.",
+      definition: "profissional que atua na área jurídica.",
       example:
-        "O advogado apresentou todos os documentos necessários durante a audiência.",
+        "O advogado analisou minuciosamente todas as cláusulas do contrato.",
     },
     {
       word: "Absurdo",
       difficulty: "2",
       category: "Adjetivo",
-      definition: "Contrário à razão, ao bom senso ou à lógica; disparatado.",
-      example: "É um absurdo esperar tanto tempo pelo atendimento.",
+      definition: "algo sem lógica ou sentido.",
+      example: "Aquele preço cobrado pelo produto parecia um absurdo.",
     },
     {
       word: "Desenhar",
       difficulty: "2",
       category: "Verbo",
-      definition:
-        "Representar formas, figuras ou objetos por meio de linhas, traços e sombras.",
-      example: "A criança gosta de desenhar paisagens em seu caderno.",
-    },
-    {
-      word: "Família",
-      difficulty: "2",
-      category: "Substantivo",
-      definition:
-        "Grupo de pessoas unidas por laços de sangue, afinidade ou afeto.",
-      example: "Toda a família se reuniu para o almoço de domingo.",
+      definition: "representar por meio de traços.",
+      example: "A menina adora desenhar paisagens com lápis colorido.",
     },
     {
       word: "Ontem",
       difficulty: "2",
       category: "Advérbio",
-      definition: "No dia imediatamente anterior ao dia de hoje.",
-      example: "Nós terminamos o relatório ontem à noite.",
+      definition: "dia anterior ao de hoje.",
+      example: "Nós terminamos o relatório da pesquisa ontem à tarde.",
     },
     {
       word: "Jeito",
       difficulty: "2",
       category: "Substantivo",
-      definition: "Modo de ser ou de agir; habilidade, destreza ou disposição.",
-      example: "Ela tem muito jeito para lidar com situações difíceis.",
+      definition: "maneira de fazer algo.",
+      example: "Ela encontrou um jeito criativo de resolver a questão.",
     },
     {
       word: "Mexer",
       difficulty: "2",
       category: "Verbo",
-      definition:
-        "Movimentar(-se), misturar com colher ou instrumento, tocar ou mexericar.",
-      example: "É preciso mexer a sopa para que não grude no fundo da panela.",
+      definition: "movimentar ou alterar.",
+      example: "É preciso mexer o molho devagar para não queimar.",
     },
     {
       word: "Problema",
       difficulty: "2",
       category: "Substantivo",
-      definition:
-        "Questão que requer solução; situação delicada, difícil ou conflituosa.",
-      example: "Eles encontraram uma solução rápida para aquele problema.",
+      definition: "situação que precisa ser resolvida.",
+      example:
+        "A equipe identificou o problema no sistema antes do lançamento.",
     },
     {
       word: "Preguiça",
       difficulty: "2",
       category: "Substantivo",
-      definition:
-        "Aversão ao trabalho, à ação ou ao esforço físico e mental; lentidão.",
-      example: "No domingo chuvoso, bateu uma preguiça de sair de casa.",
+      definition: "falta de disposição para agir.",
+      example: "Bateu uma grande preguiça de sair no domingo chuvoso.",
     },
     {
       word: "Faxina",
       difficulty: "2",
       category: "Substantivo",
-      definition:
-        "Limpeza geral e minuciosa feita em uma casa, cômodo ou espaço.",
-      example: "Sábado é dia de fazer uma faxina completa no apartamento.",
+      definition: "limpeza.",
+      example: "Fizemos uma faxina completa na casa durante o sábado.",
     },
     {
       word: "Fugir",
       difficulty: "2",
       category: "Verbo",
-      definition:
-        "Afastar-se com rapidez de um perigo, local ou pessoa; escapar.",
-      example: "O gato conseguiu fugir pela janela aberta.",
+      definition: "escapar.",
+      example: "O cachorro aproveitou o portão aberto para fugir pelo bairro.",
     },
     {
       word: "Corrigir",
       difficulty: "2",
       category: "Verbo",
-      definition: "Tornar correto; eliminar erros, falhas ou defeitos.",
-      example: "A professora vai corrigir as redações dos alunos hoje.",
+      definition: "consertar um erro.",
+      example: "O professor levou a tarde inteira para corrigir as avaliações.",
     },
     {
       word: "Jejum",
       difficulty: "2",
       category: "Substantivo",
-      definition:
-        "Abstenção total ou parcial de ingestão de alimentos por determinado período.",
-      example:
-        "O paciente precisou fazer doze horas de jejum antes do exame de sangue.",
+      definition: "período sem comer.",
+      example: "O paciente precisou ficar em jejum de oito horas para o exame.",
     },
     {
       word: "Micróbio",
       difficulty: "2",
       category: "Substantivo",
-      definition: "Organismo microscópico que pode ou não causar doenças.",
-      example: "Lavar bem as mãos evita a transmissão de qualquer micróbio.",
+      definition: "organismo microscópico.",
+      example:
+        "O cientista observou o micróbio por meio das lentes do microscópio.",
     },
     {
       word: "Atraso",
       difficulty: "2",
       category: "Substantivo",
-      definition:
-        "Ato ou efeito de atrasar-se; demora em relação a um horário fixado.",
-      example: "O voo sofreu um pequeno atraso devido ao mau tempo.",
-    },
-    {
-      word: "Bicicleta",
-      difficulty: "2",
-      category: "Substantivo",
-      definition:
-        "Veículo de duas rodas movido pelo esforço das pernas por meio de pedais.",
-      example: "Ele vai para o trabalho pedalando em sua bicicleta.",
+      definition: "demora.",
+      example:
+        "O trânsito pesado causou um grande atraso na chegada ao evento.",
     },
     {
       word: "Folclore",
       difficulty: "2",
       category: "Substantivo",
-      definition:
-        "Conjunto de tradições, lendas, crenças e costumes populares de um povo.",
-      example: "A lenda do Saci-Pererê faz parte do folclore brasileiro.",
-    },
-    {
-      word: "Exemplo",
-      difficulty: "2",
-      category: "Substantivo",
-      definition:
-        "Fato ou objeto que serve para ilustrar uma regra; modelo a ser seguido.",
-      example: "Ela é um grande exemplo de dedicação e disciplina.",
+      definition: "conjunto de tradições populares.",
+      example:
+        "As lendas do folclore brasileiro foram contadas na sala de aula.",
     },
     {
       word: "Atrás",
       difficulty: "2",
       category: "Advérbio",
-      definition: "Na parte posterior; em lugar situado após algo ou alguém.",
-      example: "O caderno caiu atrás do sofá.",
+      definition: "na parte posterior.",
+      example: "O gato se escondeu atrás do sofá da sala.",
     },
     {
       word: "Mendigo",
       difficulty: "2",
       category: "Substantivo",
-      definition:
-        "Pessoa que vive de esmolas; indivíduo em situação de extrema vulnerabilidade social.",
-      example: "O mendigo agradeceu pela refeição quente que recebeu.",
+      definition: "pessoa que pede esmolas.",
+      example: "O mendigo recebia apoio de voluntários na praça central.",
     },
     {
       word: "Mortadela",
       difficulty: "2",
       category: "Substantivo",
-      definition: "Embutido de carne moída bem temperada, servido fatiado.",
-      example: "Ele pediu um sanduíche tradicional de mortadela.",
+      definition: "tipo de embutido.",
+      example: "Pedi um sanduíche quente de mortadela na padaria.",
     },
     {
       word: "Bege",
       difficulty: "2",
       category: "Adjetivo",
-      definition: "Cor castanho-clara acinzentada, semelhante à da lã natural.",
-      example: "Ela comprou uma jaqueta bege para o inverno.",
+      definition: "cor clara entre branco e marrom.",
+      example: "Ela escolheu um casaco bege para usar durante a viagem.",
     },
     {
       word: "Fogueira",
       difficulty: "2",
       category: "Substantivo",
-      definition:
-        "Porção de lenha ou materiais inflamáveis em combustão ao ar livre.",
-      example: "Acenderam uma grande fogueira na festa junina.",
+      definition: "fogo feito ao ar livre.",
+      example: "Acendemos uma grande fogueira na noite de festa junina.",
     },
     {
       word: "Caranguejo",
       difficulty: "2",
       category: "Substantivo",
-      definition:
-        "Crustáceo decápode com carapaça rígida e pinças desenvolvidas.",
-      example: "Vimos um caranguejo caminhando pela areia da praia.",
+      definition: "crustáceo de várias patas.",
+      example: "Um pequeno caranguejo caminhava pelas areias da praia.",
     },
     {
       word: "Enxergar",
       difficulty: "2",
       category: "Verbo",
-      definition:
-        "Perceber pela visão; notar, distinguir mentalmente ou alcançar com os olhos.",
-      example: "Sem os óculos, ele não consegue enxergar as letras pequenas.",
+      definition: "ver.",
+      example: "Ele precisou colocar os óculos para enxergar as placas da rua.",
     },
     {
       word: "Sobrancelha",
       difficulty: "2",
       category: "Substantivo",
-      definition: "Linha curva de pelos situada sobre a órbita ocular.",
-      example: "Ela arqueou a sobrancelha ao ouvir a resposta curiosa.",
+      definition: "pelos acima dos olhos.",
+      example: "Ele ergueu a sobrancelha esquerda demonstrando surpresa.",
     },
     {
       word: "Milionário",
       difficulty: "2",
-      category: "Adjetivo",
-      definition: "Indivíduo que possui uma fortuna de milhões; muito rico.",
+      category: "Substantivo",
+      definition: "pessoa que possui milhões.",
       example:
-        "O empresário tornou-se milionário após o sucesso de sua empresa.",
+        "O empresário milionário investiu em projetos de preservação ambiental.",
     },
     {
       word: "Travesseiro",
       difficulty: "2",
       category: "Substantivo",
-      definition: "Almofada macia usada para apoiar a cabeça ao dormir.",
-      example: "Prefiro usar um travesseiro firme para apoiar a cabeça.",
+      definition: "apoio para a cabeça.",
+      example: "Troquei a fronha do travesseiro antes de dormir.",
     },
     {
       word: "Padrasto",
       difficulty: "2",
       category: "Substantivo",
-      definition:
-        "Marido ou companheiro da mãe em relação aos filhos de um casamento anterior.",
-      example: "Ele mantém uma ótima convivência com o seu padrasto.",
+      definition: "marido da mãe, em relação ao enteado.",
+      example:
+        "O menino preparou um cartão de aniversário para o seu padrasto.",
     },
     {
       word: "Madrasta",
       difficulty: "2",
       category: "Substantivo",
-      definition:
-        "Esposa ou companheira do pai em relação aos filhos de um casamento anterior.",
-      example: "A madrasta ajudou o menino a estudar para a prova.",
+      definition: "esposa do pai, em relação ao enteado.",
+      example: "A madrasta ajudou a organizar a festa surpresa da família.",
     },
     {
       word: "Higiene",
       difficulty: "2",
       category: "Substantivo",
-      definition:
-        "Conjunto de regras e práticas de limpeza para a preservação da saúde.",
-      example:
-        "Manter uma boa rotina de higiene é fundamental para o bem-estar.",
+      definition: "cuidados de limpeza e saúde.",
+      example: "Bons hábitos de higiene previnem diversas infecções.",
     },
     {
       word: "Cadarço",
       difficulty: "2",
       category: "Substantivo",
-      definition:
-        "Fita ou cordão utilizado para amarrar calçados ou peças de vestuário.",
-      example: "Ele parou na calçada para amarrar o cadarço do tênis.",
+      definition: "cordão usado para amarrar calçados.",
+      example: "Ele amarrou bem o cadarço do tênis antes da corrida.",
     },
     {
       word: "Cansaço",
       difficulty: "2",
       category: "Substantivo",
-      definition:
-        "Sensação de esgotamento físico ou mental decorrente de esforço contínuo.",
-      example: "O cansaço tomou conta dele após uma longa semana de trabalho.",
+      definition: "estado de fadiga.",
+      example: "O cansaço excessivo fez o jovem dormir no meio da tarde.",
     },
     {
       word: "Quiseram",
       difficulty: "2",
       category: "Verbo",
-      definition:
-        "Forma do verbo querer; tiveram o desejo ou a intenção de algo.",
-      example: "Eles não quiseram entrar no cinema antes do início do filme.",
+      definition: "desejaram.",
+      example: "Eles quiseram participar voluntariamente de toda a gincana.",
     },
     {
       word: "Pesquisa",
       difficulty: "2",
       category: "Substantivo",
-      definition:
-        "Investigação metódica e cuidadosa com o intuito de descobrir novos fatos.",
-      example: "A pesquisa científica revelou dados inéditos sobre o vírus.",
+      definition: "investigação para obter informações.",
+      example: "A aluna realizou uma pesquisa completa sobre energia solar.",
     },
     {
       word: "Textual",
       difficulty: "2",
       category: "Adjetivo",
-      definition:
-        "Relativo ou pertencente ao texto; expresso com as próprias palavras do texto.",
-      example: "A análise textual exigiu atenção aos detalhes gramaticais.",
+      definition: "relativo a texto.",
+      example: "O professor avaliou a coesão textual da redação enviada.",
     },
     {
       word: "Quase",
       difficulty: "2",
       category: "Advérbio",
-      definition: "Por pouco; aproximadamente; em estado próximo ao total.",
-      example: "Estávamos quase chegando ao destino quando a chuva começou.",
+      definition: "por pouco; aproximadamente.",
+      example: "O atleta quase bateu o recorde nacional dos cem metros.",
     },
     {
       word: "Companhia",
       difficulty: "2",
       category: "Substantivo",
-      definition:
-        "Ação de acompanhar; presença de outra pessoa; corporação ou empresa.",
-      example: "Ela sempre prefere estudar na companhia dos colegas.",
+      definition: "presença de outra pessoa.",
+      example:
+        "Foi muito agradável desfrutar da sua companhia durante o jantar.",
     },
     {
       word: "Cérebro",
       difficulty: "2",
       category: "Substantivo",
-      definition:
-        "Principal órgão do sistema nervoso central, responsável pelo pensamento e sentidos.",
+      definition: "órgão responsável por funções mentais.",
       example:
-        "O cérebro consome uma grande quantidade de energia diariamente.",
+        "O cérebro coordena tanto ações voluntárias quanto involuntárias.",
     },
     {
       word: "Refrigerante",
       difficulty: "2",
       category: "Substantivo",
-      definition: "Bebida carbonatada e adocicada de consumo comum.",
-      example: "Pedimos um suco natural em vez de tomar refrigerante.",
+      definition: "bebida gaseificada.",
+      example: "Ele preferiu tomar suco natural em vez de refrigerante gelado.",
     },
     {
       word: "Prezado",
       difficulty: "2",
       category: "Adjetivo",
-      definition:
-        "Muito estimado, querido ou respeitado em correspondências formais.",
-      example: "Prezado cliente, agradecemos pelo contato e pela preferência.",
+      definition: "estimado; querido.",
+      example:
+        "Iniciou a correspondência oficial escrevendo 'prezado cliente'.",
     },
     {
       word: "Periquito",
       difficulty: "2",
       category: "Substantivo",
-      definition:
-        "Ave psitacídea de pequeno porte, cauda longa e plumagem colorida.",
-      example: "O periquito cantava alegremente na varanda da casa.",
+      definition: "pequena ave.",
+      example: "O pequeno periquito verde cantava pousado no galho.",
     },
     {
       word: "Asterisco",
       difficulty: "2",
       category: "Substantivo",
-      definition:
-        "Sinal gráfico em forma de estrela (*) usado para notas e remissões.",
+      definition: "símbolo em forma de estrela (*).",
       example:
-        "O texto traz um asterisco apontando para a explicação no rodapé.",
+        "Coloque um asterisco ao lado dos campos de preenchimento obrigatório.",
     },
     {
       word: "Aptidão",
       difficulty: "2",
       category: "Substantivo",
-      definition:
-        "Capacidade natural ou adquirida para desempenhar tarefas com facilidade.",
-      example: "Ela demonstrou grande aptidão para a pintura desde jovem.",
+      definition: "capacidade para realizar algo.",
+      example: "Desde pequeno ele demonstrou aptidão natural para o desenho.",
     },
     {
       word: "Hélice",
       difficulty: "2",
       category: "Substantivo",
-      definition:
-        "Dispositivo mecânico com pás giratórias que impulsiona aeronaves ou barcos.",
-      example: "A hélice do ventilador começou a girar rapidamente.",
+      definition: "peça com pás que gira.",
+      example: "A hélice do ventilador começou a rodar em alta velocidade.",
     },
     {
       word: "Coceira",
       difficulty: "2",
       category: "Substantivo",
-      definition: "Sensação incômoda na pele que desperta a vontade de coçar.",
-      example: "A picada de mosquito causou uma forte coceira no braço.",
+      definition: "sensação que provoca vontade de coçar.",
+      example: "A picada do inseto provocou uma coceira incômoda no braço.",
     },
     {
       word: "Pressa",
       difficulty: "2",
       category: "Substantivo",
-      definition:
-        "Rapidez ou precipitação na realização de algo; urgência de tempo.",
-      example: "Ele saiu com tanta pressa que esqueceu as chaves na mesa.",
+      definition: "rapidez excessiva.",
+      example: "Saiu de casa com tanta pressa que esqueceu as chaves.",
     },
     {
       word: "Explodir",
       difficulty: "2",
       category: "Verbo",
-      definition:
-        "Romper-se ou estourar violentamente por força de pressão interna.",
-      example: "O balão de gás acabou por explodir perto do teto.",
+      definition: "estourar violentamente.",
+      example: "O balão de festa começou a encher até explodir de repente.",
     },
     {
       word: "Ninguém",
       difficulty: "2",
       category: "Pronome",
-      definition: "Nenhuma pessoa; ausência total de indivíduos.",
-      example: "Ninguém soube explicar o que causou o barulho lá fora.",
-    },
-    {
-      word: "Exceção",
-      difficulty: "2",
-      category: "Substantivo",
-      definition: "Aquilo que não segue a regra comum; desvio do padrão.",
-      example: "Abriram uma exceção para atender o visitante fora do horário.",
-    },
-    {
-      word: "Excesso",
-      difficulty: "2",
-      category: "Substantivo",
-      definition:
-        "Quantidade que ultrapassa o limite considerado normal ou permitido.",
-      example:
-        "O excesso de bagagem acarretou uma taxa adicional no aeroporto.",
+      definition: "nenhuma pessoa.",
+      example: "Ninguém compareceu à palestra no início da manhã de sábado.",
     },
     {
       word: "Essencial",
       difficulty: "2",
       category: "Adjetivo",
-      definition: "Que é fundamental, indispensável ou inerente à essência.",
-      example: "O consumo de água é essencial para a manutenção da saúde.",
+      definition: "indispensável.",
+      example:
+        "Beber água com frequência diária é essencial para manter a saúde.",
     },
     {
       word: "Consciência",
       difficulty: "2",
       category: "Substantivo",
-      definition:
-        "Capacidade mental de ter percepção de si e dos próprios atos morais.",
-      example: "Ele tomou a decisão com total clareza e consciência.",
-    },
-    {
-      word: "Ascensão",
-      difficulty: "2",
-      category: "Substantivo",
-      definition:
-        "Ato de subir, elevar-se; progresso ou crescimento na carreira.",
+      definition: "percepção de si e do mundo.",
       example:
-        "A rápida ascensão de sua carreira chamou a atenção da diretoria.",
+        "Ele agiu com plena consciência das consequências futuras de seus atos.",
     },
     {
       word: "Perspectiva",
       difficulty: "2",
       category: "Substantivo",
-      definition:
-        "Ponto de vista sob o qual se analisa algo; expectativa de futuro.",
-      example: "Mudar de cidade trouxe uma nova perspectiva para sua rotina.",
+      definition: "maneira de observar ou compreender algo.",
+      example:
+        "Analisar o caso sob outra perspectiva ajudou a encontrar a saída.",
     },
     {
       word: "Extraordinário",
       difficulty: "2",
       category: "Adjetivo",
-      definition:
-        "Que foge do padrão comum; fora do habitual e impressionante.",
+      definition: "fora do comum.",
       example:
-        "Os músicos fizeram um concerto extraordinário na noite passada.",
+        "O espetáculo teatral foi marcado por um talento extraordinário dos atores.",
     },
     {
       word: "Excepcional",
       difficulty: "2",
       category: "Adjetivo",
-      definition: "Fora do comum; de qualidade, talento ou valor superior.",
-      example: "O projeto entregou resultados de um nível excepcional.",
+      definition: "muito acima do comum.",
+      example: "A aluna obteve um desempenho excepcional na prova nacional.",
     },
     {
       word: "Enchente",
       difficulty: "2",
       category: "Substantivo",
-      definition:
-        "Transbordamento de águas fluviais que inunda áreas vizinhas.",
+      definition: "grande quantidade de água acumulada.",
       example:
-        "A forte tempestade provocou uma grande enchente nas ruas da cidade.",
+        "A forte tempestade provocou uma enchente nas partes baixas da cidade.",
     },
     {
       word: "Mexerica",
       difficulty: "2",
       category: "Substantivo",
-      definition:
-        "Fruta cítrica de casca fácil de retirar, variedade da tangerina.",
-      example: "Ele descascou uma mexerica perfumada após o almoço.",
+      definition: "fruta cítrica.",
+      example: "O aroma doce da mexerica descascada perfumou a sala.",
     },
     {
       word: "Berinjela",
       difficulty: "2",
       category: "Substantivo",
-      definition: "Fruto alongado e escuro amplamente utilizado na culinária.",
-      example: "Ela preparou uma deliciosa lasanha de berinjela assada.",
+      definition: "vegetal de cor geralmente roxa.",
+      example:
+        "Preparamos uma saborosa lasanha caseira recheada com berinjela.",
     },
     {
       word: "Habilidade",
       difficulty: "2",
       category: "Substantivo",
-      definition:
-        "Capacidade ou destreza para executar tarefas com facilidade.",
+      definition: "capacidade de fazer algo bem.",
       example:
-        "O pianista tocou a peça clássica com impressionante habilidade.",
+        "O músico demonstrou notável habilidade ao tocar o instrumento clássico.",
     },
     {
       word: "Adolescência",
       difficulty: "2",
       category: "Substantivo",
-      definition:
-        "Fase de transição do desenvolvimento humano entre infância e vida adulta.",
+      definition: "fase entre infância e idade adulta.",
       example:
-        "A adolescência é uma fase de muitas descobertas e transformações.",
+        "A adolescência é um período repleto de transformações e aprendizados.",
     },
     {
       word: "Circunstância",
       difficulty: "2",
       category: "Substantivo",
-      definition:
-        "Condição particular que acompanha ou cerca um fato ou acontecimento.",
+      definition: "situação ou condição.",
       example:
-        "Sob qualquer circunstância, manter a calma é sempre o melhor caminho.",
+        "Sob nenhuma circunstância podemos ignorar os protocolos de segurança.",
     },
     {
       word: "Beneficência",
       difficulty: "2",
       category: "Substantivo",
-      definition:
-        "Prática de fazer o bem; caridade voltada a pessoas necessitadas.",
+      definition: "prática de ajudar necessitados.",
       example:
-        "A associação realizou um bazar de beneficência para arrecadar fundos.",
+        "A instituição comunitária atua com foco constante na beneficência social.",
     },
     {
       word: "Acessível",
       difficulty: "2",
       category: "Adjetivo",
-      definition:
-        "A que se pode chegar com facilidade; de fácil compreensão ou preço justo.",
+      definition: "que pode ser alcançado ou utilizado.",
       example:
-        "O museu instalou rampas para garantir um trajeto acessível a todos.",
+        "O prédio instalou rampas para garantir um trajeto acessível a todos.",
     },
     {
       word: "Crescimento",
       difficulty: "2",
       category: "Substantivo",
-      definition: "Ação ou processo de crescer, aumentar ou se desenvolver.",
+      definition: "aumento; desenvolvimento.",
       example:
-        "A empresa registrou um notável crescimento nos últimos dois anos.",
+        "A empresa registrou um crescimento econômico constante ao longo do ano.",
     },
     {
       word: "Conhecimento",
       difficulty: "2",
       category: "Substantivo",
-      definition: "Conjunto de saberes, informações e competências adquiridas.",
+      definition: "informação ou saber adquirido.",
       example:
-        "A leitura constante é uma excelente forma de ampliar o conhecimento.",
+        "A leitura diária de bons livros amplia o conhecimento do indivíduo.",
     },
     {
       word: "Ressurreição",
       difficulty: "2",
       category: "Substantivo",
-      definition:
-        "Ato de voltar à vida após a morte; restauração ou renascimento.",
-      example:
-        "A celebração da ressurreição é uma data central no calendário cristão.",
+      definition: "retorno à vida.",
+      example: "O feriado pascal celebra tradicionalmente a ressurreição.",
     },
     {
       word: "Obsessão",
       difficulty: "2",
       category: "Substantivo",
-      definition: "Ideia fixa que se impõe ao pensamento de forma insistente.",
-      example: "O cuidado excessivo com a limpeza virou quase uma obsessão.",
+      definition: "pensamento ou desejo persistente.",
+      example:
+        "A busca por resultados rápidos tornou-se quase uma obsessão para ele.",
     },
     {
       word: "Impossível",
       difficulty: "2",
       category: "Adjetivo",
-      definition:
-        "Que não pode acontecer, realizar-se ou existir na realidade.",
-      example:
-        "Parecia impossível concluir o trabalho a tempo, mas a equipe conseguiu.",
+      definition: "que não pode acontecer.",
+      example: "Parecia impossível cruzar a montanha antes do cair da noite.",
     },
     {
       word: "Inocência",
       difficulty: "2",
       category: "Substantivo",
-      definition:
-        "Estado de quem não cometeu falta ou crime; pureza de intenções.",
-      example: "As provas documentadas comprovaram a inocência do réu.",
+      definition: "ausência de culpa ou malícia.",
+      example:
+        "O tribunal confirmou a plena inocência do réu após analisar os fatos.",
     },
     {
       word: "Consciente",
       difficulty: "2",
       category: "Adjetivo",
-      definition:
-        "Que tem plena noção de seus atos ou percepção lúcida do entorno.",
-      example:
-        "O motorista permaneceu lúcido e consciente durante todo o atendimento.",
+      definition: "que tem consciência de algo.",
+      example: "Ele tomou uma decisão consciente pensando no futuro coletivo.",
     },
     {
       word: "Disciplina",
       difficulty: "2",
       category: "Substantivo",
-      definition:
-        "Obediência a regras e métodos que garantem boa conduta ou aprendizado.",
+      definition: "organização e cumprimento de regras.",
       example:
-        "É necessária muita disciplina para manter a rotina de treinos diários.",
+        "A disciplina com os horários de estudo levou o jovem à aprovação.",
     },
     {
       word: "Impressionante",
       difficulty: "2",
       category: "Adjetivo",
-      definition: "Que causa forte impacto, admiração profunda ou espanto.",
+      definition: "que causa grande impacto.",
       example:
-        "A vista do topo da montanha era verdadeiramente impressionante.",
+        "A velocidade alcançada pelos carros durante a corrida foi impressionante.",
     },
     {
       word: "Ressignificar",
       difficulty: "2",
       category: "Verbo",
-      definition:
-        "Atribuir um novo significado, sentido ou valor a uma experiência.",
+      definition: "dar novo significado.",
       example:
-        "Com a terapia, ela conseguiu ressignificar as experiências difíceis do passado.",
+        "Aprender a ressignificar perdas antigas fez muito bem para a sua vida.",
     },
     {
       word: "Constrangimento",
       difficulty: "2",
       category: "Substantivo",
-      definition:
-        "Sentimento de vergonha, embaraço ou timidez em situação desconfortável.",
+      definition: "vergonha ou desconforto.",
       example:
-        "Houve um breve constrangimento quando ambos tentaram falar ao mesmo tempo.",
+        "O erro de pronúncia causou um visível constrangimento momentâneo.",
     },
     {
       word: "Convivência",
       difficulty: "2",
       category: "Substantivo",
-      definition:
-        "Ação de conviver; relação harmoniosa e contato diário entre pessoas.",
+      definition: "ato de viver com outras pessoas.",
       example:
-        "O respeito às diferenças é o pilar para uma boa convivência em grupo.",
+        "A convivência pacífica em sociedade exige respeito às diferenças.",
+    },
+    {
+      word: "Bicarbonato",
+      difficulty: "2",
+      category: "Substantivo",
+      definition: "substância usada em várias aplicações.",
+      example:
+        "Misturou uma colher de bicarbonato com água morna para a limpeza.",
+    },
+    {
+      word: "Delinquente",
+      difficulty: "2",
+      category: "Substantivo",
+      definition: "pessoa que comete delito.",
+      example: "As autoridades locais apreenderam o delinquente em flagrante.",
+    },
+    {
+      word: "Perturbar",
+      difficulty: "2",
+      category: "Verbo",
+      definition: "incomodar; atrapalhar.",
+      example:
+        "O barulho da obra ao lado insistia em perturbar a aula matinal.",
+    },
+    {
+      word: "Torácico",
+      difficulty: "2",
+      category: "Adjetivo",
+      definition: "relativo ao tórax.",
+      example:
+        "O paciente sentiu um incômodo torácico e procurou socorro médico imediato.",
+    },
+    {
+      word: "Sessenta",
+      difficulty: "2",
+      category: "Numeral",
+      definition: "número 60.",
+      example:
+        "O professor levou exatamente sessenta minutos para concluir a exposição.",
+    },
+    {
+      word: "Privilégio",
+      difficulty: "2",
+      category: "Substantivo",
+      definition: "vantagem especial.",
+      example:
+        "O acesso a saneamento básico deve ser um direito, não um privilégio.",
+    },
+    {
+      word: "Cônjuge",
+      difficulty: "2",
+      category: "Substantivo",
+      definition: "marido ou esposa.",
+      example:
+        "O formulário pedia os dados de identificação do cônjuge do declarante.",
+    },
+    {
+      word: "Exclamar",
+      difficulty: "2",
+      category: "Verbo",
+      definition: "dizer com emoção.",
+      example:
+        "Ao ver o lindo pôr do sol, ele não pôde deixar de exclamar surpreso.",
+    },
+    {
+      word: "Ansioso",
+      difficulty: "2",
+      category: "Adjetivo",
+      definition: "inquieto; apreensivo.",
+      example:
+        "O garoto permaneceu ansioso até a chegada dos resultados do vestibular.",
+    },
+    {
+      word: "Confessar",
+      difficulty: "2",
+      category: "Verbo",
+      definition: "admitir algo.",
+      example:
+        "Ele preferiu confessar o equívoco antes que ficasse ainda pior.",
+    },
+    {
+      word: "Cinquenta",
+      difficulty: "2",
+      category: "Numeral",
+      definition: "número 50.",
+      example:
+        "Faltavam apenas cinquenta metros para a linha de chegada da corrida.",
+    },
+    {
+      word: "Remessa",
+      difficulty: "2",
+      category: "Substantivo",
+      definition: "envio de algo.",
+      example:
+        "A gráfica expediu hoje a primeira grande remessa de materiais escolares.",
+    },
+    {
+      word: "Idolatrado",
+      difficulty: "2",
+      category: "Adjetivo",
+      definition: "muito admirado.",
+      example:
+        "O atacante foi idolatrado pela torcida após marcar no último lance.",
+    },
+    {
+      word: "Suspense",
+      difficulty: "2",
+      category: "Substantivo",
+      definition: "tensão causada pela expectativa.",
+      example:
+        "O filme manteve um suspense contagiante até os minutos derradeiros.",
+    },
+    {
+      word: "Subsídio",
+      difficulty: "2",
+      category: "Substantivo",
+      definition: "auxílio ou apoio.",
+      example:
+        "O governo concedeu subsídio financeiro aos pequenos produtores da região.",
+    },
+    {
+      word: "Caatinga",
+      difficulty: "2",
+      category: "Substantivo",
+      definition: "bioma típico do Nordeste.",
+      example:
+        "A vegetação xerófila e os cactos são características marcantes da Caatinga.",
+    },
+    {
+      word: "Estender",
+      difficulty: "2",
+      category: "Verbo",
+      definition: "alongar; ampliar.",
+      example: "Ela resolveu estender o tapete novo no meio da sala de estar.",
+    },
+    {
+      word: "Hesitar",
+      difficulty: "2",
+      category: "Verbo",
+      definition: "ficar indeciso.",
+      example:
+        "Não costumava hesitar ao tomar decisões cruciais para a empresa.",
     },
 
     // --- NÍVEL 3 ---
     {
-      word: "Bicarbonato",
-      difficulty: "3",
-      category: "Substantivo",
-      definition:
-        "Sal derivado do ácido carbônico, amplamente utilizado na culinária e em produtos de limpeza.",
-      example:
-        "Ela adicionou uma colher de bicarbonato à receita para o bolo crescer.",
-    },
-    {
-      word: "Delinquente",
-      difficulty: "3",
-      category: "Substantivo / Adjetivo",
-      definition: "Aquele que comete delitos, infrações ou transgride as leis.",
-      example: "A polícia deteve o delinquente logo após o furto.",
-    },
-    {
-      word: "Perturbar",
-      difficulty: "3",
-      category: "Verbo",
-      definition: "Tirar o sossego, causar desordem ou desconforto mental.",
-      example: "O barulho da obra costuma perturbar a concentração dos alunos.",
-    },
-    {
       word: "Expansão",
       difficulty: "3",
       category: "Substantivo",
-      definition:
-        "Ação de expandir, aumentar de volume, território ou alcance.",
-      example: "A empresa planeja a expansão de suas filiais para o interior.",
-    },
-    {
-      word: "Torácico",
-      difficulty: "3",
-      category: "Adjetivo",
-      definition: "Relativo ou pertencente ao tórax (peito).",
-      example: "O paciente queixou-se de uma forte dor na caixa torácica.",
-    },
-    {
-      word: "Sessenta",
-      difficulty: "3",
-      category: "Numeral",
-      definition: "Número equivalente a seis dezenas (60).",
-      example: "Ele comemorou sessenta anos com uma reunião de família.",
+      definition: "aumento; crescimento.",
+      example:
+        "A empresa planeja uma grande expansão das suas operações no próximo ano.",
     },
     {
       word: "Meteorologia",
       difficulty: "3",
       category: "Substantivo",
-      definition:
-        "Ciência que estuda a atmosfera terrestre e seus fenômenos climáticos.",
-      example: "O boletim de meteorologia alertou para tempestades no litoral.",
-    },
-    {
-      word: "Privilégio",
-      difficulty: "3",
-      category: "Substantivo",
-      definition:
-        "Vantagem, prerrogativa ou direito especial concedido a alguém.",
+      definition: "estudo do tempo e do clima.",
       example:
-        "Ter acesso à educação de ponta não deveria ser um privilégio de poucos.",
-    },
-    {
-      word: "Cônjuge",
-      difficulty: "3",
-      category: "Substantivo",
-      definition:
-        "Cada uma das pessoas unidas pelo matrimônio ou união estável; esposo ou esposa.",
-      example:
-        "É obrigatória a assinatura do cônjuge no contrato de compra do imóvel.",
-    },
-    {
-      word: "Promessa",
-      difficulty: "3",
-      category: "Substantivo",
-      definition:
-        "Compromisso verbal ou escrito de cumprir determinada ação no futuro.",
-      example: "Ele manteve a promessa de visitar os avós no fim de semana.",
-    },
-    {
-      word: "Ziquizira",
-      difficulty: "3",
-      category: "Substantivo",
-      definition:
-        "Má sorte, azar contínuo ou mal-estar passageiro e indefinido.",
-      example:
-        "Desde segunda-feira sinto uma ziquizira que me tira toda a energia.",
-    },
-    {
-      word: "Piscina",
-      difficulty: "3",
-      category: "Substantivo",
-      definition:
-        "Tanque artificial construído para a prática de natação ou recreação aquática.",
-      example: "As crianças passaram a tarde quente brincando na piscina.",
-    },
-    {
-      word: "Macete",
-      difficulty: "3",
-      category: "Substantivo",
-      definition:
-        "Dica prática, artifício ou técnica que facilita a execução de uma tarefa.",
-      example:
-        "O professor ensinou um macete rápido para resolver equações do segundo grau.",
+        "O boletim de meteorologia alertou para a formação de fortes tempestades.",
     },
     {
       word: "Empecilho",
       difficulty: "3",
       category: "Substantivo",
-      definition:
-        "Obstáculo, embaraço ou qualquer coisa que dificulte um avanço.",
+      definition: "obstáculo; dificuldade.",
       example:
-        "A falta de verba foi o maior empecilho para a conclusão do projeto.",
+        "A burocracia excessiva representou um sério empecilho ao andamento do projeto.",
     },
     {
       word: "Mal-humorado",
       difficulty: "3",
       category: "Adjetivo",
-      definition: "Que está irritado, rabugento ou com humor desagradável.",
-      example: "Ele acorda mal-humorado quando não dorme o suficiente.",
-    },
-    {
-      word: "Exclamar",
-      difficulty: "3",
-      category: "Verbo",
-      definition: "Emitir voz com ênfase, espanto, admiração ou protesto.",
-      example: '"Que paisagem incrível!", não pôde deixar de exclamar.',
-    },
-    {
-      word: "Ansioso",
-      difficulty: "3",
-      category: "Adjetivo",
-      definition: "Que sofre de ansiedade, impaciência ou expectativa intensa.",
-      example: "Ela estava ansiosa para receber a nota do exame final.",
-    },
-    {
-      word: "Confessar",
-      difficulty: "3",
-      category: "Verbo",
-      definition:
-        "Declarar a culpa, revelar um segredo ou expor pensamentos íntimos.",
-      example: "O réu decidiu confessar a verdade diante do juiz.",
-    },
-    {
-      word: "Necessidade",
-      difficulty: "3",
-      category: "Substantivo",
-      definition: "Condição daquilo que é indispensável; carência ou urgência.",
-      example: "Beber água regularmente é uma necessidade biológica do corpo.",
+      definition: "que está de mau humor.",
+      example:
+        "Ele acordou mal-humorado e evitou conversar durante a manhã inteira.",
     },
     {
       word: "Profissão",
       difficulty: "3",
       category: "Substantivo",
-      definition:
-        "Atividade especializada ou ofício exercido como meio de sustento.",
+      definition: "atividade de trabalho.",
       example:
-        "A carreira docente é uma profissão essencial para o desenvolvimento da sociedade.",
+        "Escolheu a profissão de professor motivado pela paixão em ensinar.",
     },
     {
       word: "Zigue-zague",
       difficulty: "3",
-      category: "Substantivo / Advérbio",
-      definition: "Linha ou caminho formado por curvas sinuosas e alternadas.",
-      example:
-        "O ciclista desceu a ladeira em zigue-zague para reduzir a velocidade.",
-    },
-    {
-      word: "Remessa",
-      difficulty: "3",
       category: "Substantivo",
-      definition:
-        "Conjunto de mercadorias, cartas ou valores enviados de um ponto a outro.",
-      example: "A nova remessa de livros didáticos chegou à biblioteca ontem.",
-    },
-    {
-      word: "Surpresa",
-      difficulty: "3",
-      category: "Substantivo",
-      definition: "Sentimento causado por algo imprevisto ou inesperado.",
-      example: "A festa de aniversário foi uma surpresa inesquecível para ele.",
-    },
-    {
-      word: "Idolatrado",
-      difficulty: "3",
-      category: "Adjetivo",
-      definition: "Admirado ou amado com devoção e paixão excessiva.",
+      definition: "movimento de um lado para outro.",
       example:
-        "O atacante foi idolatrado pela torcida após marcar o gol do título.",
-    },
-    {
-      word: "Cinquenta",
-      difficulty: "3",
-      category: "Numeral",
-      definition: "Número correspondente a cinco dezenas (50).",
-      example:
-        "O questionário continha cinquenta perguntas de múltipla escolha.",
+        "O ciclista desceu a ladeira fazendo um rápido zigue-zague entre os cones.",
     },
     {
       word: "Aquiescer",
       difficulty: "3",
       category: "Verbo",
-      definition: "Concordar, assentir, consentir ou anuir a uma proposta.",
+      definition: "concordar; aceitar.",
       example:
-        "A diretoria decidiu aquiescer ao pedido de folga dos funcionários.",
+        "A diretoria resolveu aquiescer com a solicitação apresentada pelos funcionários.",
     },
     {
       word: "Reivindicar",
       difficulty: "3",
       category: "Verbo",
-      definition:
-        "Exigir como direito algo que lhe pertence ou julga pertencer.",
+      definition: "exigir um direito.",
       example:
-        "Os trabalhadores organizaram uma passeata para reivindicar melhores salários.",
+        "Os trabalhadores reuniram-se para reivindicar melhores condições de trabalho.",
     },
     {
       word: "Recauchutar",
       difficulty: "3",
       category: "Verbo",
-      definition:
-        "Restaurar pneus desgastados; renovar ou consertar algo superficialmente.",
+      definition: "reformar; renovar.",
       example:
-        "A transportadora optou por recauchutar os pneus da frota para economizar.",
+        "Ele preferiu recauchutar os pneus do caminhão antes de pegar a estrada.",
     },
     {
       word: "Impressão",
       difficulty: "3",
       category: "Substantivo",
-      definition:
-        "Ato de imprimir material gráfico; sensação, ideia ou impacto inicial sobre algo.",
+      definition: "opinião ou efeito causado.",
       example:
-        "Minha primeira impressão sobre o novo colega foi extremamente positiva.",
-    },
-    {
-      word: "Licença",
-      difficulty: "3",
-      category: "Substantivo",
-      definition:
-        "Permissão concedida por autoridade competente para realizar algo; afastamento temporário.",
-      example:
-        "O engenheiro solicitou a licença da prefeitura para iniciar a construção.",
-    },
-    {
-      word: "Estender",
-      difficulty: "3",
-      category: "Verbo",
-      definition: "Alongar, desenrolar, ampliar no espaço ou no tempo.",
-      example: "Ela decidiu estender a toalha de piquenique sobre a grama.",
-    },
-    {
-      word: "Hesitar",
-      difficulty: "3",
-      category: "Verbo",
-      definition: "Ficar em dúvida, vacilar ou demorar para tomar uma decisão.",
-      example:
-        "Ele não costuma hesitar diante de oportunidades profissionais desafiadoras.",
+        "O candidato causou uma excelente primeira impressão durante a entrevista.",
     },
     {
       word: "Supérfluo",
       difficulty: "3",
-      category: "Adjetivo / Substantivo",
-      definition:
-        "Aquilo que é dispensável, inútil ou excede a necessidade básica.",
+      category: "Adjetivo",
+      definition: "desnecessário.",
       example:
-        "Cortar gastos supérfluos é fundamental para organizar as finanças familiares.",
+        "Cortou qualquer gasto considerado supérfluo para equilibrar o orçamento doméstico.",
     },
     {
       word: "Coincidência",
       difficulty: "3",
       category: "Substantivo",
-      definition:
-        "Ocorrência simultânea de acontecimentos que parecem conectados por acaso.",
+      definition: "ocorrência simultânea de fatos.",
       example:
-        "Encontrar um amigo de infância no aeroporto foi uma feliz coincidência.",
+        "Foi pura coincidência reencontrar aquele velho colega de escola no aeroporto.",
     },
     {
       word: "Frustração",
       difficulty: "3",
       category: "Substantivo",
-      definition:
-        "Sentimento de decepção e desânimo diante de um objetivo não alcançado.",
+      definition: "decepção por não alcançar algo.",
       example:
-        "Superar a frustração de uma reprovação exige resiliência e foco nos estudos.",
+        "Sentiu uma enorme frustração ao ver que o resultado não foi o esperado.",
     },
     {
       word: "Prostração",
       difficulty: "3",
       category: "Substantivo",
-      definition:
-        "Estado de extremo abatimento físico ou esgotamento emocional.",
+      definition: "grande abatimento ou fraqueza.",
       example:
-        "A gripe forte causou um estado de prostração que a deixou de cama.",
+        "A febre persistente deixou o paciente em completo estado de prostração.",
     },
     {
       word: "Insensível",
       difficulty: "3",
       category: "Adjetivo",
-      definition:
-        "Incapaz de sentir afeto, empatia ou estímulos físicos; indiferente.",
+      definition: "que não demonstra sensibilidade.",
       example:
-        "O líder foi insensível ao ignorar os problemas de saúde de sua equipe.",
+        "Ele permaneceu frio e insensível diante dos apelos dos presentes.",
     },
     {
       word: "Irrequieto",
       difficulty: "3",
       category: "Adjetivo",
-      definition: "Que não para quieto; agitado, desassossegado ou travesso.",
+      definition: "muito inquieto; agitado.",
       example:
-        "O menino irrequieto corria por todas as salas da casa sem parar.",
+        "O menino irrequieto não parava quieto na cadeira durante a apresentação.",
     },
     {
       word: "Discussão",
       difficulty: "3",
       category: "Substantivo",
-      definition:
-        "Debate ou troca de argumentos sobre determinado tema; desentendimento verbal.",
+      definition: "debate; confronto de opiniões.",
       example:
-        "A reunião gerou uma discussão produtiva sobre as novas metas do projeto.",
+        "A proposta gerou uma discussão aprofundada entre os integrantes da bancada.",
     },
     {
       word: "Execução",
       difficulty: "3",
       category: "Substantivo",
-      definition:
-        "Ato de realizar, pôr em prática ou cumprir uma tarefa planejada.",
+      definition: "realização de algo.",
       example:
-        "O sucesso da estratégia dependeu da rápida execução do plano traçado.",
+        "O planejamento foi bem feito, mas a execução da obra apresentou falhas.",
     },
     {
       word: "Consenso",
       difficulty: "3",
       category: "Substantivo",
-      definition:
-        "Acordo ou conformidade unânime de opiniões e ideias entre vários participantes.",
+      definition: "acordo entre pessoas.",
       example:
-        "A comissão chegou a um consenso sobre as alterações no regulamento.",
+        "A comissão chegou a um consenso sobre a nova redação do regulamento.",
     },
     {
       word: "Distorção",
       difficulty: "3",
       category: "Substantivo",
-      definition:
-        "Alteração do formato ou sentido original de algo; deformação da verdade.",
+      definition: "alteração ou deformação.",
       example:
-        "A matéria de jornal continha uma distorção grave dos fatos ocorridos.",
+        "O ruído causou uma sensível distorção no sinal de transmissão do áudio.",
     },
     {
       word: "Procrastinar",
       difficulty: "3",
       category: "Verbo",
-      definition:
-        "Adiar, postergar ou empurrar com a barriga tarefas importantes.",
+      definition: "adiar; deixar para depois.",
       example:
-        "Procrastinar os estudos para o concurso pode comprometer seu resultado na prova.",
+        "Costumava procrastinar tarefas importantes até a véspera da data limite.",
     },
     {
       word: "Prestígio",
       difficulty: "3",
       category: "Substantivo",
-      definition:
-        "Boa reputação, influência social, renome ou alta consideração.",
+      definition: "respeito; reconhecimento.",
       example:
-        "O cientista ganhou enorme prestígio internacional após publicar sua descoberta.",
-    },
-    {
-      word: "Suspense",
-      difficulty: "3",
-      category: "Substantivo",
-      definition:
-        "Estado de incerteza, tensão dramática ou expectativa ansiosa em uma narrativa.",
-      example:
-        "O filme manteve o suspense até os últimos segundos da cena final.",
-    },
-    {
-      word: "Subsídio",
-      difficulty: "3",
-      category: "Substantivo",
-      definition:
-        "Ajuda financeira estatal ou institucional; suporte teórico/material para algo.",
-      example:
-        "O governo aprovou o subsídio para incentivar a produção de energia solar.",
-    },
-    {
-      word: "Experiência",
-      difficulty: "3",
-      category: "Substantivo",
-      definition:
-        "Conhecimento prático adquirido pela vivência; teste, experimento ou ensaio.",
-      example:
-        "Sua longa experiência em sala de aula tornou a aula mais dinâmica.",
-    },
-    {
-      word: "Caatinga",
-      difficulty: "3",
-      category: "Substantivo",
-      definition:
-        "Bioma exclusivamente brasileiro caracterizado por clima semiárido e vegetação adaptada à seca.",
-      example:
-        "A fauna da Caatinga abriga espécies altamente adaptadas à escassez hídrica.",
+        "A instituição goza de grande prestígio internacional na área de pesquisa.",
     },
     {
       word: "Retrógrado",
       difficulty: "3",
-      category: "Adjetivo / Substantivo",
-      definition:
-        "Que anda para trás; contrário ao progresso ou com ideias arcaicas.",
+      category: "Adjetivo",
+      definition: "ultrapassado; contrário ao progresso.",
       example:
-        "Manter métodos autoritários de ensino é um pensamento retrógrado.",
+        "Adotava um posicionamento retrógrado em relação ao uso de novas tecnologias.",
     },
     {
       word: "Estéril",
       difficulty: "3",
       category: "Adjetivo",
-      definition:
-        "Incapaz de produzir frutos ou reproduzir-se; livre de germes; inútil ou improdutivo.",
+      definition: "que não produz; infértil.",
       example:
-        "O debate transformou-se em uma discussão estéril que não levou a soluções.",
+        "A discussão mostrou-se estéril, sem produzir nenhuma conclusão prática.",
     },
     {
       word: "Vicissitude",
       difficulty: "3",
       category: "Substantivo",
-      definition:
-        "Mudança ou alternância constante de eventos, sortes ou circunstâncias na vida.",
+      definition: "mudança ou dificuldade da vida.",
       example:
-        "Enfrentar cada vicissitude da vida com resiliência fortalece o caráter.",
+        "Aprendeu com sabedoria a lidar com cada vicissitude imposta pelo destino.",
     },
     {
       word: "Concessão",
       difficulty: "3",
       category: "Substantivo",
-      definition:
-        "Ato de ceder, permitir ou outorgar um direito/serviço a outrem.",
+      definition: "permissão; autorização.",
       example:
-        "A empresa privada venceu o leilão para a concessão da rodovia estadual.",
+        "A rodovia foi entregue à iniciativa privada sob o regime de concessão pública.",
     },
     {
       word: "Maciço",
       difficulty: "3",
-      category: "Adjetivo / Substantivo",
-      definition:
-        "Compacto, sólido, sem partes ocas no interior; conjunto de montanhas.",
+      category: "Adjetivo",
+      definition: "compacto; sólido.",
       example:
-        "A mesa de jantar foi confeccionada em madeira maciça de alta durabilidade.",
+        "A mesa da sala foi talhada artesanalmente em madeira de carvalho maciço.",
     },
     {
       word: "Exceção",
       difficulty: "3",
       category: "Substantivo",
-      definition:
-        "Aquilo que se afasta da regra geral ou das normas estabelecidas.",
+      definition: "aquilo que foge à regra.",
       example:
-        "Todos os alunos devem comparecer ao evento, sem nenhuma exceção.",
+        "O regulamento interno é rigoroso e não abre exceção para ninguém.",
     },
     {
       word: "Ascensão",
       difficulty: "3",
       category: "Substantivo",
-      definition:
-        "Ato de subir, elevar-se ou progredir social e profissionalmente.",
+      definition: "subida; crescimento.",
       example:
-        "Sua rápida ascensão na carreira corporativa foi fruto de dedicação integral.",
+        "Sua rápida ascensão profissional na empresa foi fruto de enorme dedicação.",
     },
     {
       word: "Excesso",
       difficulty: "3",
       category: "Substantivo",
-      definition:
-        "Quantidade que ultrapassa os limites convenientes, a medida ou a moderação.",
+      definition: "quantidade além do necessário.",
       example:
-        "O excesso de tarefas acumuladas aumentou o cansaço dos colaboradores.",
+        "O excesso de velocidade é uma das causas frequentes de acidentes na pista.",
     },
     {
       word: "Persistência",
       difficulty: "3",
       category: "Substantivo",
-      definition:
-        "Qualidade de quem persevera, insiste e não desiste diante dos obstáculos.",
+      definition: "insistência; constância.",
       example:
-        "A persistência diária na rotina de treino garantiu sua aprovação no teste físico.",
+        "Graças à sua admirável persistência, o cientista concluiu o experimento com sucesso.",
     },
     {
       word: "Exclusividade",
       difficulty: "3",
       category: "Substantivo",
-      definition:
-        "Caráter daquilo que é restrito, único, reservado a poucas pessoas.",
+      definition: "qualidade do que é exclusivo.",
       example:
-        "A emissora adquiriu os direitos de transmissão dos jogos com exclusividade.",
+        "A emissora obteve a exclusividade da cobertura esportiva do torneio.",
     },
     {
       word: "Abstinência",
       difficulty: "3",
       category: "Substantivo",
-      definition:
-        "Ação voluntária ou médica de privar-se do uso ou consumo de algo.",
+      definition: "privação; ato de evitar algo.",
       example:
-        "O médico recomendou a abstinência total de cafeína durante o tratamento.",
+        "Ele manteve abstinência de cafeína por recomendação médica nas últimas semanas.",
     },
     {
       word: "Assertividade",
       difficulty: "3",
       category: "Substantivo",
-      definition:
-        "Habilidade de expressar ideias com firmeza, clareza e respeito mútuo.",
+      definition: "expressão clara e firme.",
       example:
-        "A assertividade do palestrante manteve a plateia engajada durante o evento.",
+        "Ela comunicou as diretrizes aos colaboradores com segurança e assertividade.",
     },
     {
       word: "Extraoficial",
       difficulty: "3",
       category: "Adjetivo",
-      definition:
-        "Que não possui caráter formal, reconhecimento público ou validação oficial.",
+      definition: "que não é oficial.",
       example:
-        "O resultado extraoficial da votação começou a circular antes da apuração.",
+        "Circulou uma notícia de caráter extraoficial antes da divulgação do edital.",
     },
     {
       word: "Extraterrestre",
       difficulty: "3",
-      category: "Adjetivo / Substantivo",
-      definition:
-        "Que provém de fora do planeta Terra ou habita o espaço sideral.",
+      category: "Adjetivo",
+      definition: "originário de fora da Terra.",
       example:
-        "Telescópios espaciais buscam sinais de vida extraterrestre em outros sistemas solares.",
+        "Os astrônomos investigam sinais no espaço em busca de vida extraterrestre.",
     },
     {
       word: "Profissionalização",
       difficulty: "3",
       category: "Substantivo",
-      definition:
-        "Processo de capacitação técnica, instrução e qualificação para o mercado de trabalho.",
+      definition: "preparação para uma profissão.",
       example:
-        "A profissionalização dos jovens da comunidade reduziu os índices de desemprego local.",
+        "O curso comunitário oferece programas voltados à profissionalização de jovens.",
     },
     {
       word: "Inconstitucional",
       difficulty: "3",
       category: "Adjetivo",
-      definition:
-        "Que vai de encontro aos preceitos e regras da Constituição vigente.",
+      definition: "contrário à Constituição.",
       example:
-        "O tribunal julgou o novo decreto municipal como uma medida inconstitucional.",
+        "O tribunal declarou o artigo inconstitucional por ferir direitos fundamentais.",
     },
     {
       word: "Cóccix",
       difficulty: "3",
       category: "Substantivo",
-      definition: "Pequeno osso terminal da coluna vertebral dos vertebrados.",
+      definition: "último osso da coluna.",
       example:
-        "Ele sofreu uma fratura dolorosa no cóccix após escorregar na calçada molhada.",
+        "Sentiu forte dor no cóccix após sofrer uma queda feia na escadaria.",
     },
     {
       word: "Pronunciamento",
       difficulty: "3",
       category: "Substantivo",
-      definition:
-        "Declaração solene, manifesto público ou discurso formal proferido por uma autoridade.",
+      definition: "declaração ou discurso público.",
       example:
-        "O pronunciamento oficial do presidente foi transmitido em rede nacional de rádio e TV.",
+        "O governador fez um pronunciamento solene transmitido em rede nacional.",
     },
     {
       word: "Circunferência",
       difficulty: "3",
       category: "Substantivo",
-      definition:
-        "Linha curva fechada cujos pontos distam igualmente do centro; perímetro circular.",
+      definition: "linha que contorna um círculo.",
       example:
-        "O aluno calculou a medida da circunferência usando o valor de pi.",
+        "Calculou o comprimento exato da circunferência utilizando a fórmula clássica.",
     },
     {
       word: "Onomatopeia",
       difficulty: "3",
       category: "Substantivo",
-      definition:
-        "Figura de linguagem que consiste na criação de palavras imitando ruídos ou sons reais.",
+      definition: "palavra que imita um som.",
       example:
-        'As histórias em quadrinhos empregam bastante a onomatopeia "bum" para explosões.',
+        "As histórias em quadrinhos fazem largo uso de onomatopeia para ruídos.",
     },
     {
       word: "Paralelepípedo",
       difficulty: "3",
       category: "Substantivo",
-      definition:
-        "Prisma com seis faces paralelogramas; bloco de pedra usado no calçamento de vias.",
+      definition: "sólido geométrico.",
       example:
-        "A rua antiga do centro histórico ainda preserva o calçamento de paralelepípedo.",
+        "A rua histórica da cidade antiga ainda era pavimentada com paralelepípedo.",
     },
     {
       word: "Reivindicação",
       difficulty: "3",
       category: "Substantivo",
-      definition:
-        "Demanda formal em que se pede ou reclama por um direito violado ou pretendido.",
+      definition: "exigência de um direito.",
       example:
-        "A principal reivindicação dos professores era o piso salarial nacional.",
+        "A pauta continha uma justa reivindicação por mais segurança no local.",
     },
     {
       word: "Psicologia",
       difficulty: "3",
       category: "Substantivo",
-      definition:
-        "Ciência que estuda os processos mentais, os sentimentos e o comportamento humano.",
+      definition: "estudo da mente e do comportamento.",
       example:
-        "A consulta de psicologia auxiliou a equipe a lidar com a sobrecarga de trabalho.",
+        "Ela ingressou na faculdade de Psicologia com interesse na área clínica.",
     },
     {
       word: "Incompreensível",
       difficulty: "3",
       category: "Adjetivo",
-      definition: "Que não se consegue compreender, decifrar ou entender.",
+      definition: "que não pode ser entendido.",
       example:
-        "A letra do bilhete estava tão ilegível que a mensagem ficou incompreensível.",
+        "O texto cifrado permaneceu incompreensível mesmo após diversas tentativas.",
     },
     {
       word: "Psicopedagogia",
       difficulty: "3",
       category: "Substantivo",
-      definition:
-        "Área de conhecimento que estuda e atua sobre os processos de aprendizagem humana e suas dificuldades.",
+      definition: "estudo dos processos de aprendizagem.",
       example:
-        "O atendimento em psicopedagogia identificou a origem das dificuldades de leitura do garoto.",
+        "O atendimento de Psicopedagogia ajudou o estudante a superar suas dificuldades escolares.",
     },
     {
       word: "Característica",
       difficulty: "3",
-      category: "Substantivo / Adjetivo",
-      definition:
-        "Particularidade, traço distintivo ou atributo que define uma pessoa ou objeto.",
+      category: "Substantivo",
+      definition: "qualidade ou traço.",
       example:
-        "A pontualidade britânica é a principal característica daquele coordenador.",
+        "A calma inabalável sob pressão é uma marcante característica de sua liderança.",
     },
     {
       word: "Acessibilidade",
       difficulty: "3",
       category: "Substantivo",
-      definition:
-        "Condição ou qualidade que possibilita a pessoas com deficiência usufruírem de espaços, sistemas e produtos.",
+      definition: "possibilidade de acesso para todos.",
       example:
-        "O prédio reformado instalou rampas e elevadores sonoros para garantir total acessibilidade.",
+        "O novo terminal rodoviário foi projetado priorizando a acessibilidade de pessoas com deficiência.",
     },
     {
       word: "Sustentabilidade",
       difficulty: "3",
       category: "Substantivo",
-      definition:
-        "Capacidade de suprir as necessidades presentes sem esgotar os recursos das futuras gerações.",
+      definition: "uso responsável dos recursos.",
       example:
-        "O uso de energia limpa e o reúso de água integram as metas de sustentabilidade do projeto.",
+        "Adotaram medidas de sustentabilidade para reduzir a geração de lixo plástico.",
     },
     {
       word: "Biodiversidade",
       difficulty: "3",
       category: "Substantivo",
-      definition:
-        "Variedade e riqueza de todas as espécies de seres vivos existentes em um ecossistema.",
-      example: "A floresta amazônica abriga a maior biodiversidade do planeta.",
+      definition: "variedade de seres vivos.",
+      example:
+        "A Floresta Amazônica abriga uma das maiores taxas de biodiversidade do planeta.",
     },
     {
       word: "Contemporâneo",
       difficulty: "3",
-      category: "Adjetivo / Substantivo",
-      definition:
-        "Que pertence à mesma época histórica ou ao período atual em que se vive.",
+      category: "Adjetivo",
+      definition: "atual; da mesma época.",
       example:
-        "O autor escreve sobre os conflitos emocionais do homem contemporâneo.",
+        "Visitamos uma galeria com obras consagradas de arte do período contemporâneo.",
     },
     {
       word: "Arbitrariamente",
       difficulty: "3",
       category: "Advérbio",
-      definition:
-        "De maneira arbitrária; fundada apenas na própria vontade ou capricho, sem amparo legal.",
+      definition: "de maneira injusta ou sem critério.",
       example:
-        "O gestor demitiu o funcionário arbitrariamente sem apresentar justificativa cabível.",
+        "O gestor decidiu arbitrariamente mudar o calendário sem ouvir o restante da equipe.",
     },
     {
       word: "Pseudônimo",
       difficulty: "3",
-      category: "Substantivo / Adjetivo",
-      definition:
-        "Nome fictício ou falso adotado por um autor ou artista para assinar suas obras.",
+      category: "Substantivo",
+      definition: "nome usado no lugar do verdadeiro.",
       example:
-        "O escritor preferiu publicar suas poesias românticas sob um pseudônimo.",
+        "O renomado autor publicou seus primeiros contos sob um pseudônimo discreto.",
     },
     {
       word: "Imprescindível",
       difficulty: "3",
       category: "Adjetivo",
-      definition:
-        "De que não se pode abrir mão; estritamente indispensável e essencial.",
+      definition: "indispensável; essencial.",
       example:
-        "O planejamento prévio é imprescindível para o sucesso pedagógico de qualquer aula.",
+        "O uso de equipamentos de proteção individual é imprescindível no canteiro de obras.",
     },
     {
       word: "Excentricidade",
       difficulty: "3",
       category: "Substantivo",
-      definition:
-        "Caráter ou comportamento extravagante, fora do comum, singular ou bizarro.",
+      definition: "comportamento incomum.",
       example:
-        "A decoração de sua casa refletia toda a sua excentricidade artística.",
+        "Costumava encarar com naturalidade cada excentricidade no modo de vestir do amigo.",
     },
     {
       word: "Paralelogramo",
       difficulty: "3",
       category: "Substantivo",
-      definition:
-        "Quadrilátero geométrico plano cujos lados opostos são paralelos entre si.",
+      definition: "quadrilátero com lados opostos paralelos.",
       example:
-        "O losango e o retângulo são casos particulares da figura geométrica paralelogramo.",
+        "Os alunos desenharam a figura de um paralelogramo durante a aula de geometria.",
     },
     {
       word: "Constitucional",
       difficulty: "3",
       category: "Adjetivo",
-      definition:
-        "Relativo à Constituição ou que está em conformidade estrita com suas leis.",
+      definition: "de acordo com a Constituição.",
       example:
-        "O direito à ampla defesa e ao contraditório é uma garantia constitucional expressa.",
+        "A nova emenda atendeu plenamente a todos os preceitos de ordem constitucional.",
     },
     {
       word: "Autoconhecimento",
       difficulty: "3",
       category: "Substantivo",
-      definition:
-        "Conhecimento aprofundado que um indivíduo adquire a respeito de seu próprio caráter e emoções.",
+      definition: "conhecimento sobre si mesmo.",
       example:
-        "A prática de reflexão diária desenvolve o autoconhecimento e a inteligência emocional.",
+        "O processo terapêutico auxiliou profundamente no desenvolvimento do autoconhecimento.",
     },
     {
       word: "Incompatibilidade",
       difficulty: "3",
       category: "Substantivo",
-      definition:
-        "Falta de harmonia, impossibilidade de convivência pacífica ou de coexistência mútua.",
+      definition: "falta de compatibilidade.",
       example:
-        "A incompatibilidade de horários impediu que os dois amigos viajassem juntos.",
+        "Havia uma clara incompatibilidade de horários entre o estágio e as aulas da faculdade.",
+    },
+    {
+      word: "Ziquizira",
+      difficulty: "3",
+      category: "Substantivo",
+      definition: "azar; má sorte.",
+      example:
+        "Depois de tantos imprevistos seguidos no mesmo dia, achou que pegou uma ziquizira danada.",
+    },
+    {
+      word: "Necessidade",
+      difficulty: "3",
+      category: "Substantivo",
+      definition: "aquilo que é necessário.",
+      example:
+        "Houve necessidade de convocar uma reunião extraordinária para tratar da emergência.",
+    },
+    {
+      word: "Extraordinariamente",
+      difficulty: "3",
+      category: "Advérbio",
+      definition: "de modo excepcional.",
+      example:
+        "O jovem pianista tocou extraordinariamente bem na noite de abertura do festival.",
+    },
+    {
+      word: "Irresponsabilidade",
+      difficulty: "3",
+      category: "Substantivo",
+      definition: "falta de responsabilidade.",
+      example:
+        "Dirigir manuseando o telefone celular é uma grande demonstração de irresponsabilidade.",
+    },
+    {
+      word: "Inconsequente",
+      difficulty: "3",
+      category: "Adjetivo",
+      definition: "que age sem pensar nas consequências.",
+      example:
+        "Sua atitude inconsequente acabou colocando em perigo todos os passageiros.",
+    },
+    {
+      word: "Desnecessário",
+      difficulty: "3",
+      category: "Adjetivo",
+      definition: "que não é necessário.",
+      example:
+        "Gerar desavenças por motivos tão pequenos é completamente desnecessário.",
+    },
+    {
+      word: "Contraditório",
+      difficulty: "3",
+      category: "Adjetivo",
+      definition: "que apresenta contradição.",
+      example:
+        "O depoimento da testemunha mostrou-se confuso e contraditório diante dos fatos apurados.",
+    },
+    {
+      word: "Simultaneamente",
+      difficulty: "3",
+      category: "Advérbio",
+      definition: "ao mesmo tempo.",
+      example:
+        "As duas provas foram aplicadas simultaneamente em todas as salas do colégio.",
+    },
+    {
+      word: "Particularidade",
+      difficulty: "3",
+      category: "Substantivo",
+      definition: "característica específica.",
+      example:
+        "Cada dialeto regional possui a sua própria particularidade fonética e cultural.",
+    },
+
+    // --- NÍVEL Extra ---
+    {
+      word: "Constitucionalmente",
+      difficulty: "Extra",
+      category: "Advérbio",
+      definition:
+        "De acordo com a Constituição ou com as leis estabelecidas por ela.",
+      example:
+        "O direito à educação é constitucionalmente garantido a todos os cidadãos.",
+    },
+    {
+      word: "Interdisciplinaridade",
+      difficulty: "Extra",
+      category: "Substantivo",
+      definition:
+        "Integração de conhecimentos de diferentes disciplinas para estudar um assunto.",
+      example:
+        "O projeto escolar apostou na interdisciplinaridade entre história e literatura.",
+    },
+    {
+      word: "Anticonstitucional",
+      difficulty: "Extra",
+      category: "Adjetivo",
+      definition: "Que é contrário à Constituição ou às suas regras.",
+      example:
+        "A medida provisória foi revogada por conter teor abertamente anticonstitucional.",
+    },
+    {
+      word: "Inconstitucionalidade",
+      difficulty: "Extra",
+      category: "Substantivo",
+      definition: "Condição de algo que está em desacordo com a Constituição.",
+      example:
+        "O Supremo Tribunal julgou a inconstitucionalidade do novo dispositivo de lei.",
+    },
+    {
+      word: "Imprescindibilidade",
+      difficulty: "Extra",
+      category: "Substantivo",
+      definition:
+        "Característica daquilo que é indispensável, necessário; aquilo de que não se pode abrir mão.",
+      example:
+        "O laudo médico destacou a imprescindibilidade do repouso para a recuperação.",
+    },
+    {
+      word: "Extraordinariamente",
+      difficulty: "Extra",
+      category: "Advérbio",
+      definition: "De maneira excepcional, fora do comum ou muito especial.",
+      example:
+        "A equipe trabalhou extraordinariamente bem para bater todas as metas do trimestre.",
+    },
+    {
+      word: "Psicopedagogia",
+      difficulty: "Extra",
+      category: "Substantivo",
+      definition:
+        "Área que estuda e auxilia os processos de aprendizagem, considerando aspectos psicológicos e pedagógicos.",
+      example:
+        "O atendimento com profissional de psicopedagogia auxiliou na superação dos bloqueios de leitura.",
+    },
+    {
+      word: "Pseudocientífico",
+      difficulty: "Extra",
+      category: "Adjetivo",
+      definition:
+        "Que parece científico, mas não possui comprovação ou fundamentos científicos adequados.",
+      example:
+        "O artigo desmentiu as alegações daquele tratamento considerado pseudocientífico.",
+    },
+    {
+      word: "Desproporcionalidade",
+      difficulty: "Extra",
+      category: "Substantivo",
+      definition: "Falta de proporção ou equilíbrio entre duas ou mais coisas.",
+      example:
+        "A defesa apontou evidente desproporcionalidade entre a infração cometida e o valor da multa.",
+    },
+    {
+      word: "Paralelepípedo",
+      difficulty: "Extra",
+      category: "Substantivo",
+      definition:
+        "Sólido geométrico que possui seis faces em forma de paralelogramos; também é o nome dado a certos blocos usados em calçamentos.",
+      example:
+        "A rua histórica da cidade ainda conserva o calçamento original de paralelepípedo.",
+    },
+    {
+      word: "Otorrinolaringologista",
+      difficulty: "Extra",
+      category: "Substantivo",
+      definition:
+        "Médico especializado em doenças do ouvido, nariz e garganta.",
+      example:
+        "Consultei um otorrinolaringologista para investigar a causa da perda auditiva.",
+    },
+    {
+      word: "Oftalmologista",
+      difficulty: "Extra",
+      category: "Substantivo",
+      definition: "Médico especializado na saúde e nas doenças dos olhos.",
+      example:
+        "Faço exames de rotina com o oftalmologista todos os anos para checar a visão.",
+    },
+    {
+      word: "Eletrodoméstico",
+      difficulty: "Extra",
+      category: "Substantivo",
+      definition:
+        "Aparelho elétrico utilizado em atividades domésticas, como geladeira, liquidificador e máquina de lavar.",
+      example:
+        "A máquina de lavar é um eletrodoméstico indispensável na rotina familiar.",
+    },
+    {
+      word: "Extraescolar",
+      difficulty: "Extra",
+      category: "Adjetivo",
+      definition: "Que acontece fora do ambiente ou das atividades escolares.",
+      example:
+        "Aulas de natação e teatro são excelentes opções de atividade extraescolar.",
+    },
+    {
+      word: "Hidroelétrica",
+      difficulty: "Extra",
+      category: "Adjetivo",
+      definition:
+        "Relacionada à produção de energia elétrica utilizando a força da água.",
+      example:
+        "A usina hidroelétrica é uma das principais fontes de abastecimento da região.",
+    },
+    {
+      word: "Infraestrutura",
+      difficulty: "Extra",
+      category: "Substantivo",
+      definition:
+        "Conjunto de estruturas e recursos necessários para o funcionamento de um lugar, serviço ou atividade.",
+      example:
+        "A cidade investiu pesado na modernização da infraestrutura de transportes e saneamento.",
+    },
+    {
+      word: "Micro-organismo",
+      difficulty: "Extra",
+      category: "Substantivo",
+      definition:
+        "Ser vivo muito pequeno, geralmente invisível a olho nu, como algumas bactérias e fungos.",
+      example:
+        "O biólogo identificou um novo tipo de micro-organismo presente no solo da floresta.",
+    },
+    {
+      word: "Socioemocional",
+      difficulty: "Extra",
+      category: "Adjetivo",
+      definition:
+        "Relacionado aos aspectos sociais e emocionais de uma pessoa, como sentimentos, relações e comportamentos.",
+      example:
+        "O currículo pedagógico atual enfatiza o desenvolvimento socioemocional dos alunos.",
+    },
+    {
+      word: "Circunstancialmente",
+      difficulty: "Extra",
+      category: "Advérbio",
+      definition:
+        "De acordo com uma determinada circunstância ou situação; ocasionalmente.",
+      example:
+        "O trajeto precisou ser alterado circunstancialmente por conta das obras na pista.",
+    },
+    {
+      word: "Excepcionalmente",
+      difficulty: "Extra",
+      category: "Advérbio",
+      definition:
+        "De maneira excepcional, diferente do que normalmente acontece.",
+      example:
+        "Excepcionalmente neste sábado, a biblioteca permanecerá aberta no período da tarde.",
+    },
+    {
+      word: "Inquestionavelmente",
+      difficulty: "Extra",
+      category: "Advérbio",
+      definition:
+        "De maneira que não pode ser questionada ou colocada em dúvida.",
+      example:
+        "O cientista é inquestionavelmente uma das maiores referências mundiais na sua área.",
+    },
+    {
+      word: "Irresponsabilidade",
+      difficulty: "Extra",
+      category: "Substantivo",
+      definition:
+        "Falta de responsabilidade; comportamento de quem não cumpre seus deveres ou não considera as consequências de seus atos.",
+      example:
+        "Ultrapassar em local proibido é uma atitude de extrema irresponsabilidade.",
+    },
+    {
+      word: "Conscientização",
+      difficulty: "Extra",
+      category: "Substantivo",
+      definition:
+        "Processo de tornar alguém consciente de algo, levando à compreensão de determinado assunto ou problema.",
+      example:
+        "A campanha de conscientização alertou a população sobre o combate à dengue.",
+    },
+    {
+      word: "Contemporaneidade",
+      difficulty: "Extra",
+      category: "Substantivo",
+      definition:
+        "Característica ou condição daquilo que pertence ao tempo atual ou à época presente.",
+      example:
+        "O museu abriu uma exposição dedicada a debater os dilemas da contemporaneidade.",
+    },
+    {
+      word: "Pluriculturalidade",
+      difficulty: "Extra",
+      category: "Substantivo",
+      definition:
+        "Existência e convivência de diferentes culturas em um mesmo espaço ou sociedade.",
+      example:
+        "A rica pluriculturalidade do povo brasileiro reflete a fusão de diversas tradições.",
+    },
+    {
+      word: "Psicomotricidade",
+      difficulty: "Extra",
+      category: "Substantivo",
+      definition:
+        "Área que relaciona os movimentos do corpo aos aspectos mentais, emocionais e cognitivos.",
+      example:
+        "Os exercícios com bola e obstáculos estimulam a psicomotricidade infantil.",
+    },
+    {
+      word: "Antissocial",
+      difficulty: "Extra",
+      category: "Adjetivo",
+      definition:
+        "Que apresenta comportamento contrário à convivência social ou que evita o contato e a interação com outras pessoas.",
+      example:
+        "Por ser tímido, muitas vezes era interpretado de forma equivocada como antissocial.",
+    },
+    {
+      word: "Corresponsabilidade",
+      difficulty: "Extra",
+      category: "Substantivo",
+      definition: "Responsabilidade compartilhada entre duas ou mais pessoas.",
+      example:
+        "A limpeza dos ambientes comuns é uma corresponsabilidade de todos os moradores.",
+    },
+    {
+      word: "Incompatibilidade",
+      difficulty: "Extra",
+      category: "Substantivo",
+      definition:
+        "Falta de compatibilidade; condição de coisas ou pessoas que não conseguem funcionar ou conviver adequadamente juntas.",
+      example:
+        "A incompatibilidade entre os programas impossibilitou a instalação do aplicativo.",
+    },
+    {
+      word: "Intermunicipal",
+      difficulty: "Extra",
+      category: "Adjetivo",
+      definition: "Que ocorre ou se realiza entre dois ou mais municípios.",
+      example:
+        "Ele utiliza diariamente a linha de transporte intermunicipal para trabalhar na capital.",
     },
   ],
   DEFAULT_STUDENTS: [
@@ -7039,6 +6971,6 @@ window.APP_DATA = {
       history: [],
     },
   ],
-  DIFFICULTY_LEVELS: ["1", "2", "3"],
+  DIFFICULTY_LEVELS: ["1", "2", "3", "Extra"],
   AVATARS: ["🦊", "🐼", "🦁", "🦉", "🐯", "🐠", "🐺", "🐰", "🐹", "👻"],
 };

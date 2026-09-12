@@ -357,10 +357,36 @@ const DEFAULT_WORDS = window.APP_DATA?.DEFAULT_WORDS || [];
 
 const DEFAULT_STUDENTS = window.APP_DATA?.DEFAULT_STUDENTS || [];
 
-const DIFFICULTY_LEVELS = window.APP_DATA?.DIFFICULTY_LEVELS || ["1", "2", "3"];
+const DIFFICULTY_LEVELS = window.APP_DATA?.DIFFICULTY_LEVELS || [
+  "1",
+  "2",
+  "3",
+  "Extra",
+];
 
-const getDifficultyLabel = (level) =>
-  level === "Todos" ? "Todos" : `Nível ${level}`;
+// const getDifficultyLabel = (level) => {
+//   if (level === "Todos") return "Todos";
+//   if (level === "Extra" || level === "Nível Extra") return "Nível Extra";
+//   return `Nível ${level}`;
+// };
+
+const getDifficultyLabel = (level) => {
+  switch (level) {
+    case "Todos":
+      return "Todos"; // Geral
+    case "1":
+      return "Nível 1"; // Fácil
+    case "2":
+      return "Nível 2"; // Médio
+    case "3":
+      return "Nível 3"; // Difícil
+    case "Extra":
+    case "Nível Extra":
+      return "Extra"; // Avançado
+    default:
+      return level;
+  }
+};
 
 const normalizeDifficulty = (value) =>
   ({
@@ -370,6 +396,8 @@ const normalizeDifficulty = (value) =>
     "Nível 1": "1",
     "Nível 2": "2",
     "Nível 3": "3",
+    Extra: "Extra",
+    "Nível Extra": "Extra",
   })[value] || value;
 
 const normalizeWord = (word, index = 0) => ({
@@ -1106,7 +1134,9 @@ function App() {
         (item) => !DIFFICULTY_LEVELS.includes(item.difficulty),
       );
       if (invalidLevel) {
-        throw new Error("Os níveis permitidos são Nível 1, Nível 2 e Nível 3.");
+        throw new Error(
+          "Os níveis permitidos são Nível 1, Nível 2, Nível 3 e Nível Extra.",
+        );
       }
 
       setWordsList((currentWords) => [...wordsToAdd, ...currentWords]);
@@ -2301,6 +2331,7 @@ function App() {
                     <option value="1">1</option>
                     <option value="2">2</option>
                     <option value="3">3</option>
+                    <option value="Extra">Extra</option>
                   </select>
                 </div>
                 <div>
@@ -2399,6 +2430,7 @@ function App() {
                       <option value="1">Nível 1</option>
                       <option value="2">Nível 2</option>
                       <option value="3">Nível 3</option>
+                      <option value="Extra">Nível Extra</option>
                     </select>
                   </div>
                   <button
